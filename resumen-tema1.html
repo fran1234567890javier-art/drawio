@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tema 1 · La sociedad de los medios de masas · Resumen visual</title>
+<style>
+:root{--ink:#222;--bg:#f4f1ea}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.45}
+header.top{background:#1f2937;color:#fff;padding:22px 20px 14px;text-align:center}
+header.top h1{margin:0;font-size:1.8rem}
+header.top p{margin:4px 0 0;opacity:.8;font-size:.9rem}
+nav{position:sticky;top:0;z-index:20;background:#111827;padding:8px 10px;display:flex;gap:6px;flex-wrap:wrap;align-items:center;box-shadow:0 2px 8px #0005}
+nav a{color:#fff;text-decoration:none;font-size:.78rem;padding:4px 9px;border-radius:14px;background:var(--c,#374151);white-space:nowrap}
+nav a:hover{filter:brightness(1.2)}
+nav input{margin-left:auto;padding:5px 10px;border-radius:14px;border:0;min-width:160px}
+nav button{border:0;border-radius:14px;padding:5px 10px;cursor:pointer;background:#fde68a}
+#prog{height:6px;background:#374151}
+#bar{height:100%;width:0;background:#34d399;transition:width .3s}
+main{max-width:1200px;margin:0 auto;padding:14px}
+section{margin:26px 0;padding:16px;border-radius:16px;background:#fff8;border-left:10px solid var(--c)}
+section>h2{margin:0 0 4px;color:var(--c);font-size:1.5rem;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+section>h2 label{font-size:.75rem;color:#444;font-weight:400;margin-left:auto;cursor:pointer;background:#fff;padding:3px 9px;border-radius:12px;border:1px solid #ccc}
+section>.src{font-size:.75rem;color:#777;margin:0 0 10px}
+h3{margin:18px 0 8px;color:var(--c);border-bottom:2px dashed var(--c);padding-bottom:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;align-items:start}
+.grid.s{grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}
+.grid.w{grid-template-columns:repeat(auto-fit,minmax(380px,1fr))}
+.box{background:#fff;border:3px solid var(--c);border-radius:10px;padding:10px 12px}
+.box h4{margin:0 0 6px;background:var(--c);color:#fff;padding:3px 8px;border-radius:6px;font-size:.95rem}
+.box ul{margin:4px 0 4px 16px;padding:0}
+.box.fill{background:var(--c);color:#fff}
+.box.fill h4{background:#0003}
+.sq{aspect-ratio:1/1;min-height:150px;background:var(--c);color:#fff;border-radius:6px;padding:10px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;font-size:.85rem;box-shadow:3px 3px 0 #0003}
+.sq .e{font-size:2.4rem;line-height:1.1}
+.sq b{font-size:.98rem}
+.sq.w{background:#fff;color:var(--ink);border:3px solid var(--c)}
+.note{background:#fff176;padding:12px 12px 14px;box-shadow:4px 6px 10px #0004;transform:rotate(-1.2deg);font-family:"Segoe Print","Comic Sans MS","Bradley Hand",cursive;font-size:.88rem;border-top:14px solid #0001}
+.note:nth-child(even){transform:rotate(1.3deg)}
+.note.pk{background:#ffc1d4}.note.gn{background:#b9f6ca}.note.bl{background:#b3e5fc}.note.or{background:#ffd8a8}
+.note b{display:block;margin-bottom:3px}
+.flip{background:#fff;border:3px dashed var(--c);border-radius:10px;padding:10px 12px;cursor:pointer;min-height:90px}
+.flip .q{font-weight:700}
+.flip .a{display:none;margin-top:6px;padding-top:6px;border-top:1px solid #ccc}
+.flip.on .a{display:block}
+.flip:not(.on):after{content:"👆 toca para ver";display:block;font-size:.7rem;color:#888;margin-top:6px}
+.tblw{overflow-x:auto;background:#fff;border-radius:8px;border:2px solid var(--c)}
+table{border-collapse:collapse;width:100%;font-size:.85rem}
+th{background:var(--c);color:#fff;padding:6px 8px;text-align:left}
+td{padding:6px 8px;border-top:1px solid #ddd;vertical-align:top}
+td:first-child{font-weight:700;background:#0000000a}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:8px 0}
+.flow span.st{background:var(--c);color:#fff;border-radius:6px;padding:6px 10px;font-weight:600;font-size:.85rem}
+.flow span.ar{font-size:1.3rem;color:var(--c)}
+.chip{display:inline-block;background:var(--c);color:#fff;border-radius:12px;padding:1px 9px;font-size:.78rem;margin:2px}
+.big{font-size:1.05rem}
+.quote{border-left:5px solid var(--c);background:#fff;padding:8px 12px;font-style:italic;margin:8px 0}
+.tl{list-style:none;margin:0;padding:6px 0 14px;display:flex;gap:10px;overflow-x:auto}
+.tl li{flex:0 0 150px;background:#fff;border-top:6px solid var(--c);border-radius:6px;padding:6px 8px;font-size:.78rem;box-shadow:2px 2px 6px #0002}
+.tl li b{display:block;color:var(--c);font-size:1rem}
+.tetrad{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tetrad .box{min-height:130px}
+details{background:#fff;border:2px solid var(--c);border-radius:8px;padding:6px 10px;margin:8px 0}
+summary{cursor:pointer;font-weight:700;color:var(--c)}
+.hide{display:none!important}
+.legend{display:flex;gap:10px;flex-wrap:wrap;font-size:.8rem;margin:6px 0}
+@media(max-width:600px){.grid.w{grid-template-columns:1fr}.tetrad{grid-template-columns:1fr}}
+@media print{nav,#prog{display:none}.flip .a{display:block}}
+</style>
+</head>
+<body>
+<header class="top">
+<h1>📺 TEMA 1 · La sociedad de los medios de masas</h1>
+<p>Medios de Comunicación y Sociedad Digital · Prof. Dr. Pedro Luis Pérez Díaz · Facultad de Comunicación y Documentación (Univ. de Murcia) · Resumen visual de las 219 diapositivas</p>
+</header>
+<div id="prog"><div id="bar"></div></div>
+<nav id="nav">
+<a href="#mapa" style="--c:#374151">🗺️ Mapa</a>
+<a href="#s11" style="--c:#1d4ed8">1.1 Tecnología</a>
+<a href="#s12" style="--c:#1d4ed8">1.2 Leyes McLuhan</a>
+<a href="#s13" style="--c:#1d4ed8">1.3 Tecnologías</a>
+<a href="#s14" style="--c:#1d4ed8">1.4 Auge masas</a>
+<a href="#tiempo" style="--c:#0f766e">⏳ Línea tiempo</a>
+<a href="#s21" style="--c:#c2410c">2.1 Bases s.XIX-XX</a>
+<a href="#s22" style="--c:#c2410c">2.2 Perspectivas</a>
+<a href="#s31" style="--c:#7e22ce">3.1 Folklore→masa</a>
+<a href="#s32" style="--c:#7e22ce">3.2 Apoc. e integr.</a>
+<a href="#repaso" style="--c:#be123c">🧠 Repaso</a>
+<input id="q" type="search" placeholder="🔍 Buscar (ej. McLuhan)">
+<button id="tg">👁️ Mostrar/ocultar respuestas</button>
+</nav>
+<main>
+
+<!-- ============ MAPA ============ -->
+<section id="mapa" style="--c:#374151">
+<h2>🗺️ Mapa general del tema</h2>
+<p class="src">Diapositivas 1-3. Haz clic en cualquier cuadrado para saltar a esa parte. El tema tiene 3 bloques.</p>
+<div class="legend"><span class="chip" style="--c:#1d4ed8">Bloque 1 · azul</span><span class="chip" style="--c:#c2410c">Bloque 2 · naranja</span><span class="chip" style="--c:#7e22ce">Bloque 3 · morado</span><span class="chip" style="--c:#555">Cuadrado = idea clave</span><span class="chip" style="--c:#555">Rectángulo = explicación</span><span class="chip" style="--c:#555">Posit = ejemplo / truco</span></div>
+<div class="grid s">
+<a class="sq" href="#s11" style="--c:#1d4ed8;text-decoration:none"><span class="e">⚙️</span><b>1.1</b>Tecnología, sociedad y medios</a>
+<a class="sq" href="#s12" style="--c:#1d4ed8;text-decoration:none"><span class="e">🔱</span><b>1.2</b>Las leyes de los medios (tétrada)</a>
+<a class="sq" href="#s13" style="--c:#1d4ed8;text-decoration:none"><span class="e">📡</span><b>1.3</b>Tecnologías para la comunicación</a>
+<a class="sq" href="#s14" style="--c:#1d4ed8;text-decoration:none"><span class="e">📰</span><b>1.4</b>El auge de los medios de masas</a>
+<a class="sq" href="#s21" style="--c:#c2410c;text-decoration:none"><span class="e">🏭</span><b>2.1</b>Bases: cambio s.XIX→XX</a>
+<a class="sq" href="#s22" style="--c:#c2410c;text-decoration:none"><span class="e">👥</span><b>2.2</b>Primeras perspectivas medios-sociedad</a>
+<a class="sq" href="#s31" style="--c:#7e22ce;text-decoration:none"><span class="e">🎭</span><b>3.1</b>Del folklore a la cultura masiva</a>
+<a class="sq" href="#s32" style="--c:#7e22ce;text-decoration:none"><span class="e">🦸</span><b>3.2</b>Apocalípticos e integrados</a>
+</div>
+<div class="note" style="max-width:520px;margin-top:16px"><b>📝 Nota sobre este resumen</b>Índice oficial (diap. 2): 1) Evolución y auge de los medios de masas · 2) La sociedad de los medios de masas · 3) La cultura de masas. Algunas diapositivas son solo imágenes (59, 77, 119, 134, 206) y no tienen texto extraíble; lo marco donde importa. Lo que está marcado con 💡 es un añadido mío, no del temario.</div>
+</section>
+
+<!-- ============ 1.1 ============ -->
+<section id="s11" style="--c:#1d4ed8">
+<h2>⚙️ 1.1 Tecnología, sociedad y medios <label><input type="checkbox" data-k="s11"> ✔ Lo domino</label></h2>
+<p class="src">Diapositivas 4-65</p>
+
+<h3>🏛️ Los medios y el poder (diap. 4-5)</h3>
+<div class="grid">
+<div class="box"><h4>Medios ↔ economía y política</h4><ul><li>Están siempre relacionados con estructuras <b>económicas y políticas</b>.</li><li>Todo medio tiene un <b>coste</b> y un valor económico; se compite por su <b>control y acceso</b>.</li><li>Sujetos a <b>regulación</b> legal, política y económica.</li><li>Se ven como <b>instrumentos de poder</b> por su capacidad de influir.</li></ul></div>
+<div class="box"><h4>3 elementos comunes de la historia de los medios</h4>
+<div class="grid s" style="grid-template-columns:repeat(3,1fr)"><div class="sq" style="--c:#1d4ed8;min-height:110px"><span class="e">🎯</span>Necesidades, propósitos o usos comunicativos</div><div class="sq" style="--c:#2563eb;min-height:110px"><span class="e">📡</span>Tecnologías para comunicar públicamente a muchos a distancia</div><div class="sq" style="--c:#3b82f6;min-height:110px"><span class="e">⚖️</span>Formas de regulación y control</div></div></div>
+</div>
+
+<h3>💬 Tipos de comunicación y proceso (diap. 7-8)</h3>
+<div class="grid s">
+<div class="sq w" style="--c:#1d4ed8"><span class="e">🧍</span>Intrapersonal</div>
+<div class="sq w" style="--c:#1d4ed8"><span class="e">🗣️</span>Interpersonal</div>
+<div class="sq w" style="--c:#1d4ed8"><span class="e">📱</span>Interpersonal mediada</div>
+<div class="sq w" style="--c:#1d4ed8"><span class="e">👥</span>Grupal</div>
+<div class="sq w" style="--c:#1d4ed8"><span class="e">🏢</span>Organizacional / institucional</div>
+</div>
+<p><b>Proceso de la comunicación (7 pasos + ruido):</b></p>
+<div class="flow"><span class="st">1 Emisor</span><span class="ar">→</span><span class="st">2 Codificación</span><span class="ar">→</span><span class="st">3 Mensaje</span><span class="ar">→</span><span class="st">4 Canal</span><span class="ar">→</span><span class="st">5 Decodificación</span><span class="ar">→</span><span class="st">6 Receptor</span><span class="ar">→</span><span class="st">7 Feedback</span><span class="st" style="background:#b91c1c">⚡ Ruido (afecta a todo)</span></div>
+
+<h3>📢 La comunicación de masas definida (diap. 9-16)</h3>
+<div class="grid">
+<div class="box"><h4>Comunicación de masas</h4>Producción industrializada y distribución de múltiples mensajes mediante dispositivos tecnológicos, normalmente los <b>medios tradicionales</b> (impresos, radio y TV). Lo <b>industrial</b> es central. Ej.: la industria del cine (estudios, salas, catering… trabajando juntos).</div>
+<div class="box"><h4>Industria mediática vs. medios</h4><ul><li><b>Industria mediática</b>: las empresas que lo hacen.</li><li><b>Medios de comunicación</b>: los dispositivos (papel del periódico, la televisión…).</li><li>Las empresas envían mensajes a través de los medios.</li></ul></div>
+<div class="box"><h4>Similitudes con otras formas</h4><ul><li>Se hace a través de medios (WhatsApp en grupos, videoconferencias por cables y satélites, profesores subiendo clases a YouTube).</li><li>Los canales pueden ser los mismos que en la comunicación interpersonal, grupal y organizacional.</li><li>Se describe con los mismos elementos (fuente, codificador…).</li></ul></div>
+</div>
+<p><b>3 diferencias importantes:</b> fuente · transmisión · feedback</p>
+<div class="grid">
+<div class="sq" style="--c:#1d4ed8"><span class="e">🏢</span><b>Fuente</b>No una persona: una <b>organización o empresa</b> compleja asume la responsabilidad.</div>
+<div class="sq" style="--c:#2563eb"><span class="e">📻</span><b>Transmisión</b>Demasiado compleja para una persona: varias <b>organizaciones grandes</b> (antenas de TV/radio, impresión y distribución).</div>
+<div class="sq" style="--c:#3b82f6"><span class="e">↩️</span><b>Feedback</b>Muy <b>unidireccional</b>; llega a un intermediario, no al emisor. Se clasifica en: síncrono/asíncrono y si llega al emisor inicial u otro intermediario.</div>
+</div>
+<div class="grid" style="margin-top:12px">
+<div class="note"><b>Feedback en otras formas</b>Va directo a quien creó el mensaje: inmediato (aplausos tras una conferencia) o diferido (un e-mail).</div>
+<div class="note pk"><b>Feedback en masas</b>Millones ven un programa: imposible responder todos. Incluso un clic en un anuncio lo gestiona alguien designado, no el creador (publicistas/anunciantes no entienden los datos).</div>
+<div class="note gn"><b>Medidores de audiencia</b>• <b>EGM</b> (AIMC): encuestas sobre consumo de medios. • <b>Audimetría</b>: audímetros para consumo de TV. Cortometraje "¿Quién está ahí?" cuestiona su validez.</div>
+</div>
+<h4>📊 Tabla comparativa (diap. 16)</h4>
+<div class="tblw"><table><tr><th></th><th>Interpersonal</th><th>Interpersonal mediada</th><th>De masas</th></tr>
+<tr><td>Mensaje</td><td>Emplea todos los sentidos</td><td>Típicamente verbal y/o visual</td><td>Típicamente verbal y/o visual</td></tr>
+<tr><td>Fuente</td><td>Un individuo</td><td>Un individuo</td><td>Una o más organizaciones</td></tr>
+<tr><td>Codificación</td><td>Cerebro del individuo</td><td>Cerebro + tecnología</td><td>Organización + tecnología</td></tr>
+<tr><td>Canal</td><td>El aire</td><td>El aire, la tecnología</td><td>El aire, la tecnología</td></tr>
+<tr><td>Receptor</td><td>Pocos individuos en la misma ubicación</td><td>Pocos o muchos en la misma ubicación</td><td>Mucha gente en diferentes localizaciones</td></tr>
+<tr><td>Decodificación</td><td>Cerebro del individuo</td><td>Tecnología + cerebro</td><td>Tecnología + cerebro</td></tr>
+<tr><td>Feedback</td><td>Inmediato y directo</td><td>Síncrono o asíncrono, generalmente directo</td><td>Síncrono o asíncrono, generalmente indirecto</td></tr>
+<tr><td>Ruido</td><td colspan="2">Ambiental, mecánico y semántico</td><td>Ambiental, mecánico y semántico, a veces causado por las organizaciones</td></tr></table></div>
+
+<h3>🛋️ La comunicación masiva en la vida diaria: 6 usos (diap. 17-26)</h3>
+<p>Los medios satisfacen deseos privados y a la vez nos llevan a <b>compartir</b> materiales mediáticos (posible por su naturaleza industrial y sus tecnologías de producción y distribución).</p>
+<div class="grid s">
+<div class="sq" style="--c:#f59e0b"><span class="e">😄</span><b>Placer</b>Necesidad básica que alivia tensiones: serie, crucigrama, anuncio. Se usa en conversaciones cotidianas.</div>
+<div class="sq" style="--c:#10b981"><span class="e">🍻</span><b>Sociabilidad</b>Experimentar juntos el contenido (ej. partido de la Champions).</div>
+<div class="sq" style="--c:#8b5cf6"><span class="e">🧓</span><b>Compañía</b>Paciente en hospital o mayor en casa. <b>Interacción parasocial</b>.</div>
+<div class="sq" style="--c:#ec4899"><span class="e">💞</span><b>Emociones</b>Unión con celebridades; en extremo, obsesión o acoso.</div>
+<div class="sq" style="--c:#0ea5e9"><span class="e">🔎</span><b>Información</b>Vigilar el entorno: tiempo, cartelera, anuncios clasificados.</div>
+<div class="sq" style="--c:#ef4444"><span class="e">🧩</span><b>Interpretación</b>Buscar el porqué: editoriales, tertulias, respuestas.</div>
+</div>
+<div class="grid" style="margin-top:12px">
+<div class="note pk"><b>Interacción parasocial</b>Conexión psicológica que algunos usuarios establecen con famosos que conocen a través de los medios.</div>
+<div class="note bl"><b>Interpretación: ejemplo</b>Preadolescentes que sienten vergüenza de preguntar a sus padres y escuchan opiniones en TikTok, una comedia romántica o un single de Justin Bieber.</div>
+<div class="note"><b>Credibilidad</b>Depende de si el mensaje <b>refuerza o contradice</b> los valores del receptor. Los jóvenes, aún construyendo identidad, son un público protegido y especial.</div>
+</div>
+
+<h3>🌍 Medios, cultura y sociedad (diap. 27-41)</h3>
+<div class="grid">
+<div class="box"><h4>Cultura</h4>Formas de vida transmitidas a los miembros de una sociedad a lo largo del tiempo y que la mantienen unida. Incluye <b>comportamientos aprendidos, creencias y valores</b>. Guía: quién pertenece, dónde aprender y trabajar, cómo comer y dormir, cómo actuar con familia, amigos y extraños.</div>
+<div class="box"><h4>Sociedad</h4>Gran número de personas, grupos y organizaciones en la misma área geográfica, conectados por una <b>cultura compartida</b>.</div>
+<div class="box"><h4>Subculturas</h4>Grupos con hábitos extraños o inusuales que la cultura tolera porque no amenazan los modos de vida extendidos. La cultura define qué argumentos son aceptables (ej. vegetarianismo sí; canibalismo o incesto, nulo).</div>
+</div>
+<p>En poblaciones pequeñas la cultura se transmite con comunicación interpersonal. <b>Los medios presentan ideas de la cultura de 3 formas:</b></p>
+<div class="grid">
+<div class="box"><h4>① Códigos de conducta aceptables</h4>Nos dirigen hacia lo aceptable y cómo hablar de ello. La prensa indica cómo funciona el gobierno; las revistas de moda, lo que es atractivo. Puede que no estemos de acuerdo, pero sabemos que son ideas compartidas.</div>
+<div class="box"><h4>② Qué y a quién tener en cuenta</h4>Dicen quién es "famoso" (estrellas, científicos) y definen líderes a seguir. Las noticias muestran la "vida real"; la ficción, lo que hacen. Las representaciones pueden ser críticas, satíricas o heroicas, y dan idea de qué cualidades esperar en un buen líder.</div>
+<div class="box"><h4>③ Entendernos a nosotros mismos y nuestra (des)conexión</h4>Nos comparamos con lo que muestran (¿soy guapo/a? ¿tengo madera de líder?). Podemos negar la importancia o sentir que hay que estar "in" (comprar ropa, informarse). Los medios actúan como <b>"ventana"</b>.</div>
+</div>
+<div class="grid" style="margin-top:12px">
+<div class="note bl"><b>Conexión</b>Informativos y campañas nos dicen que somos parte de una nación, región, ciudad, barrio. Tristeza por un terremoto lejano, euforia con los seguidores del equipo, comunión con una causa moral o política.</div>
+<div class="note pk"><b>Desconexión</b>Podemos ver como enemigos a países o personas que "no comparten los valores fundamentales", salvo que tengamos razones personales para no creer las representaciones.</div>
+<div class="note gn"><b>Aaron Sorkin</b>Series como <i>El Ala Oeste de la Casa Blanca</i>: visión romántica e idealista de la política y los medios (muestra qué valores importan y cómo deberían ser los líderes).</div>
+</div>
+
+<h4>🔗 Seis grados de separación (diap. 39-41)</h4>
+<div class="grid">
+<div class="box"><h4>Experimento de Milgram (1967)</h4><b>Stanley Milgram</b>, psicólogo de Yale, "fenómeno del mundo pequeño". Estadounidenses elegidos al azar debían enviar postales a personas de Massachusetts y el medio oeste. Conocían nombre, ocupación y localización aproximada del destinatario y la enviaban al amigo/conocido con más probabilidades de conocerlo. Conclusión: todos relacionados por una cadena de contactos → <b>6 grados de separación</b> (aún discutido).</div>
+<div class="box"><h4>Los seis grados de Kevin Bacon (1994)</h4>Tres estudiantes de la Univ. de Virginia crearon el juego. <b>Número de Bacon</b> = grados que separan a un actor de Kevin Bacon (Bacon = 0). Ejemplo: <b>Charlie Chaplin = 3</b>: Chaplin–Marlon Brando (<i>La condesa de Hong Kong</i>) → Brando–Laurence Fishburne (<i>Apocalypse Now!</i>) → Fishburne–Bacon (<i>Quicksilver</i>).</div>
+<div class="box"><h4>Oracle of Bacon y excepciones</h4>Aplicación web con la base de datos IMDb (oracleofbacon.org). Excepciones: <b>Elsa Masriera</b> (no menos de 7 grados) y <b>Fred Ott</b>, ayudante de Edison (imposible). Números célebres: <b>Reagan 2 · Hitler 3 · Juan Pablo II 5</b>.</div>
+</div>
+
+<h3>⚠️ Críticas a los medios masivos (diap. 42-47)</h3>
+<div class="grid s">
+<div class="sq" style="--c:#b91c1c"><span class="e">🎭</span><b>Estereotipos</b>Representaciones predecibles que reflejan y a veces crean prejuicios.</div>
+<div class="sq" style="--c:#b91c1c"><span class="e">🏛️</span><b>Ideologías políticas</b>Creencias sobre quién debería tener mayor poder y por qué.</div>
+<div class="sq" style="--c:#b91c1c"><span class="e">📉</span><b>Calidad cultural</b>Van en detrimento de la calidad de nuestra cultura.</div>
+<div class="sq" style="--c:#b91c1c"><span class="e">🎛️</span><b>Manipulación</b>Política y económica de las audiencias.</div>
+</div>
+<div class="grid" style="margin-top:12px">
+<div class="box"><h4>Poder sobre nuestras vidas</h4>Parecen reflejo de partes de la sociedad que no conocemos de primera mano. Mucha gente acepta lo que dicen sobre lo que cuenta en su mundo y por qué, y cree que sus códigos describen a mucha gente aunque no sus propias normas. Aceptan sus imágenes como punto de partida para entender su lugar y su (des)conexión.</div>
+<div class="box"><h4>Todos estamos influidos</h4>Hay que "dar un paso atrás" y examinar su papel con perspectiva. <b>Objetivo de la asignatura</b>: ser mediáticamente "letrado", <b>no</b> cínico ni desconfiado. Hay mucho que disfrutar. Se trata de evaluar mejor lo que vemos y oímos.</div>
+</div>
+
+<h3>🧠 Alfabetización mediática (diap. 47-55)</h3>
+<div class="quote">Capacidad de <b>acceder, analizar, evaluar y comunicar</b> mensajes en una variedad de formas. (Más amplia que la alfabetización, que es comprender y usar símbolos escritos o impresos.) Es uno de los antídotos esenciales contra la <b>desinformación</b>: muchos propagan bulos por no tener cautelas básicas al consumir información.</div>
+<p><b>6 principios fundamentales</b></p>
+<div class="grid s">
+<div class="sq" style="--c:#0369a1"><span class="e">🏗️</span><b>1 · Construidos</b>Son una reconstrucción, creación humana, un relato; no realidad pura.</div>
+<div class="sq" style="--c:#0284c7"><span class="e">💰</span><b>2 · Entorno comercial</b>Necesidad de ingresos y beneficios, a menudo vendiendo publicidad.</div>
+<div class="sq" style="--c:#0891b2"><span class="e">🏛️</span><b>3 · Entorno político</b>Normas del gobierno y lucha de grupos de interés; implicaciones político-ideológicas.</div>
+<div class="sq" style="--c:#0d9488"><span class="e">🎬</span><b>4 · Géneros primarios</b>Información, entretenimiento, educación y publicidad. Cada medio con sus códigos.</div>
+<div class="sq" style="--c:#059669"><span class="e">🧑‍💻</span><b>5 · Receptores activos</b>Interpretan, filtran y critican según su experiencia y contexto.</div>
+<div class="sq" style="--c:#16a34a"><span class="e">🪟</span><b>6 · Representaciones importantes</b>Seleccionan, interpretan y enmarcan: fijan la agenda y los marcos narrativos.</div>
+</div>
+<div class="grid" style="margin-top:12px">
+<div class="note"><b>Principio 2 · Concentración</b>"Muchos medios en muy pocas manos" (concentración empresarial). La diap. 51 enlaza al mapa de grupos mediáticos en España (PDF/interactivo).</div>
+<div class="note pk"><b>Principio 4 · Ejemplo</b>Una comparecencia de un presidente autonómico se ve distinta en un periódico que en un programa de humor televisivo. Coincidencia clave: organizan el mundo en las 4 formas narrativas.</div>
+<div class="note gn"><b>Principios 5 y 6 juntos</b>Aunque la audiencia sea activa, los medios tienen importancia crucial para la imagen que la sociedad tiene de sí misma.</div>
+</div>
+
+<h3>🧭 Determinismo tecnológico vs. ecología de los medios (diap. 56-65)</h3>
+<div class="tblw"><table><tr><th></th><th>Ecología de los medios</th><th>Determinismo tecnológico</th></tr>
+<tr><td>Idea</td><td>Cómo medios y tecnologías de la información afectan percepción, comprensión, sentimientos y valores</td><td>La tecnología es la fuerza principal que impulsa el desarrollo histórico y social</td></tr>
+<tr><td>Enfoque</td><td>Interdependencia e interacción mutua medios-sociedad</td><td>Influencia unidireccional de la tecnología en la sociedad</td></tr>
+<tr><td>Causalidad</td><td>Multidireccional</td><td>Predominantemente unidireccional (la tecnología es el agente de cambio)</td></tr>
+<tr><td>Complejidad</td><td>Aborda la complejidad del ecosistema mediático, impacto holístico</td><td>Simplifica: relación causa-efecto directa</td></tr></table></div>
+<h4>🍁 Escuela de Toronto (ecología mediática)</h4>
+<div class="grid">
+<div class="box"><h4>Harold Innis</h4>Los medios tienen <b>sesgo temporal o espacial</b>.<ul><li><b>Medios pesados</b> (geoglifos, petroglifos…) → civilizaciones de larga duración y poco espacio. Ej.: Egipto (5.000 años).</li><li><b>Medios livianos</b> (cuero escrito, palimpsestos, quipus…) → sociedades breves y de grandes territorios. Ej.: Imperio Romano, Inca.</li></ul></div>
+<div class="box"><h4>Marshall McLuhan (1911-1980)</h4>Discípulo de Innis. Las tecnologías intelectuales (oralidad, escritura, TV, informática…) influyen en cómo concebimos el mundo y lo social. El medio impone un <b>modo de percibir</b>: una nueva tecnología rompe el equilibrio entre los sentidos. Aparece en <i>Annie Hall</i> (Woody Allen, 1977).</div>
+<div class="box"><h4>"Medio" = entorno</h4>Sentido convencional: canal de información. Sentido McLuhan: <b>ambiente</b> que modela y estructura la sociedad. Como en biología: si cambias el medio, cambias el organismo; si cambia el medio de comunicación, cambia la cultura.</div>
+</div>
+<div class="grid s" style="margin-top:12px">
+<div class="sq" style="--c:#1d4ed8"><span class="e">🦾</span><b>Principio 1</b>Los medios son <b>extensiones</b> de facultades físicas o psíquicas (la técnica es el ser humano extendido).</div>
+<div class="sq" style="--c:#1d4ed8"><span class="e">🔧</span><b>Principio 2</b>Las sociedades se moldean más por los <b>medios</b> que por los <b>contenidos</b> (principio de Innis).</div>
+<div class="sq" style="--c:#1d4ed8"><span class="e">🪆</span><b>Principio 3</b>El contenido de un medio es <b>otro medio anterior</b>.</div>
+</div>
+<div class="flow"><span class="st">TV</span><span class="ar">contiene →</span><span class="st">cine, radio, fotografía, escritura, palabra hablada</span></div>
+<div class="flow"><span class="st">Libro impreso → escritura</span><span class="st">Escritura → palabra hablada</span><span class="st">Cine → fotografía</span></div>
+</section>
+
+<!-- ============ 1.2 ============ -->
+<section id="s12" style="--c:#1d4ed8">
+<h2>🔱 1.2 Las leyes de los medios (tétrada de McLuhan) <label><input type="checkbox" data-k="s12"> ✔ Lo domino</label></h2>
+<p class="src">Diapositivas 67-73</p>
+<div class="grid">
+<div class="box"><h4>McLuhan en breve</h4><ul><li>Autor fetiche de la <b>ecología de la comunicación</b>.</li><li>Los medios son <b>extensiones</b> de las capacidades cognitivas y sensoriales humanas.</li><li>Formados por, y dan forma a, las capacidades cognitivas (atención a los sentidos).</li><li>Cultura <b>oral</b> vs. <b>alfabética</b> = <b>oído</b> vs. <b>vista</b>.</li><li>Analiza el impacto de los medios electrónicos; medio = tecnología (soporte y canal).</li></ul></div>
+<div class="note"><b>🧠 Truco: E-O-R-R</b><b>E</b>xtensión · <b>O</b>bsolescencia · <b>R</b>ecuperación · <b>R</b>eversión. Pregúntate de cualquier tecnología: ¿qué extiende, qué hace obsoleto, qué recupera, qué revierte?</div>
+</div>
+<h3>Las 4 leyes con sus ejemplos</h3>
+<div class="tetrad">
+<div class="box" style="--c:#16a34a"><h4>1 · EXTENSIÓN 🦾</h4>"Cada tecnología extiende o amplifica algún órgano o facultad del usuario" (aumenta, refuerza, intensifica, hace posible).<ul><li>Monasterios, iglesias, relojes → percepción del tiempo</li><li>Transportes → las piernas / percepción de distancias y espacio</li><li>Perspectiva · lectura en silencio · imprenta → conciencia individual</li><li>Radio · televisión · Internet</li></ul></div>
+<div class="box" style="--c:#dc2626"><h4>2 · OBSOLESCENCIA 🗑️</h4>"Cuando un medio extiende una facultad, partes del entorno de lo extendido se vuelven obsoletas. Si una zona de la experiencia se intensifica, otra queda disminuida o bloqueada" (caducidad, pérdida de relevancia).<ul><li>Escritura → la <b>memoria</b>, la ley, la costumbre</li><li>Automóvil → el caballo y otros transportes</li><li>Radio, TV, vídeo, Internet…</li></ul></div>
+<div class="box" style="--c:#2563eb"><h4>3 · RECUPERACIÓN ♻️</h4>"Todo medio recupera previamente algo obsoleto" (resurgir, reavivar, volver a ser relevante).<ul><li>Música en streaming ↔ vinilos</li><li>Internet ↔ lectura</li><li>Redes sociales ↔ comunidad omnipresente</li></ul></div>
+<div class="box" style="--c:#9333ea"><h4>4 · REVERSIÓN 🔄</h4>"Cada forma, llevada al límite de su potencial, invierte sus características" (contradicción, lo opuesto, paradoja, auto-negación).<ul><li>Automóvil → atascos y falta de movilidad</li><li>Fotografía digital → falta de acceso por exceso</li><li>Redes sociales → fractura social y polarización</li></ul></div>
+</div>
+<h3>✍️ Ejercicio de la diapositiva 73: el smartphone</h3>
+<p>La diapositiva solo plantea las 4 preguntas. Haz tú la respuesta antes de tocar. Las sugerencias son <b>💡 añadido mío</b>.</p>
+<div class="grid">
+<div class="flip" style="--c:#16a34a"><div class="q">¿Qué extiende?</div><div class="a">💡 Memoria, voz, vista, alcance de contacto, orientación.</div></div>
+<div class="flip" style="--c:#dc2626"><div class="q">¿Qué hace obsoleto?</div><div class="a">💡 Cámara compacta, agenda, mapas en papel, reloj despertador, cabina telefónica.</div></div>
+<div class="flip" style="--c:#2563eb"><div class="q">¿Qué recupera?</div><div class="a">💡 La conversación escrita/epistolar (mensajes), la plaza pública y la comunidad.</div></div>
+<div class="flip" style="--c:#9333ea"><div class="q">¿Qué revierte?</div><div class="a">💡 Hiperconexión que produce aislamiento; estar siempre disponible reduce la disponibilidad real.</div></div>
+</div>
+</section>
+
+<!-- ============ 1.3 ============ -->
+<section id="s13" style="--c:#1d4ed8">
+<h2>📡 1.3 Tecnologías para la comunicación <label><input type="checkbox" data-k="s13"> ✔ Lo domino</label></h2>
+<p class="src">Diapositivas 75-100</p>
+<div class="grid">
+<div class="box"><h4>🔁 El bucle sociedad ↔ tecnología</h4>La tecnología <b>no</b> es solo respuesta a una necesidad funcional. El contexto social y cultural determina qué tecnología se desarrolla y esta contribuye a la forma de la sociedad y la cultura. Ejemplos: arado+regadío → agricultura → ciudades · escritura → ley → imperios · transporte → comercio → industria.</div>
+<div class="box"><h4>📱 Tecnología = forma de organizar</h4>No solo máquina: forma de organizar cómo nos relacionamos. Smartphone: hablamos distinto, estamos siempre disponibles, compartimos fotos y emociones al instante. La tecnología trae una <b>lógica nueva</b>: vivir conectados, valorar la inmediatez, mostrar la identidad en redes.</div>
+</div>
+<h3>MEDIOS = TECNOLOGÍAS DEL SENTIDO · 4 dimensiones</h3>
+<div class="grid s">
+<div class="sq" style="--c:#0369a1"><span class="e">🛠️</span><b>Tecnológica</b>Herramientas para crear, almacenar y difundir contenidos.</div>
+<div class="sq" style="--c:#0284c7"><span class="e">🏢</span><b>Institucional</b>Cómo se organiza el trabajo y quién lo gestiona (empresas, redacciones, equipos).</div>
+<div class="sq" style="--c:#0891b2"><span class="e">💶</span><b>Económica</b>Recursos, dinero y modelos de negocio (creación y monetización de valor).</div>
+<div class="sq" style="--c:#0d9488"><span class="e">🎨</span><b>Cultural</b>Papel en la sociedad e influencia en identidad y cultura.</div>
+</div>
+
+<h3>🖨️ La imprenta (diap. 78-84)</h3>
+<div class="grid">
+<div class="box"><h4>Gutenberg</h4>Entre <b>1450 y 1456</b> imprime una Biblia con <b>tipos móviles</b>; tecnología tan perfeccionada que no cambió hasta el s. XVIII. Chinos y coreanos experimentaron antes. Antes, el libro manuscrito conservaba las marcas del copista: obra única e irrepetible.</div>
+<div class="box"><h4>Del almacén al medio</h4>En la Edad Media temprana el libro era un <b>repositorio de sabiduría</b> (textos sagrados, conservados incorruptos), no un medio de comunicación. Forma: <b>códice o códex</b> (páginas manuscritas con tapas gruesas), antecesor del libro actual; liquidó los rollos y el pergamino.</div>
+<div class="box"><h4>Efectos (McLuhan)</h4><ul><li>Repetición indefinida y sin alteraciones del texto.</li><li>Antes: reuniones en espacios abiertos (fiestas, ferias, religiosas). Ahora: lectura <b>individual y aislada</b> → reflexionar, releer, jerarquizar → puntos de vista <b>privados</b>.</li><li>Nace la etapa visual/mecánica: <b>"Era Gutenberg"</b>.</li></ul></div>
+</div>
+<div class="grid" style="margin-top:12px">
+<div class="note bl"><b>Pensamiento lineal</b>Letra tras letra, palabra tras palabra, como eslabones de una cadena → pensamiento lineal y <b>racional</b>. Espacio y tiempo uniformes.</div>
+<div class="note pk"><b>Escritura/imprenta → linealidad, razón · Visuales → simultaneidad, emoción · Digitales → combinan todo.</b></div>
+<div class="note gn"><b>Otro ejemplo de McLuhan</b>La pólvora volvió superflua la organización feudal: los castillos dejaron de ser seguros.</div>
+</div>
+
+<h3>¿La tecnología nace de una necesidad? (diap. 85-88)</h3>
+<div class="grid">
+<div class="box"><h4>Normalmente sí…</h4>Se aplica a una necesidad previa: la imprenta reemplaza el copiado a mano; el telégrafo, los mensajes importantes entregados en persona.</div>
+<div class="box"><h4>…a veces no</h4>Nace sin necesidad evidente: <b>cine</b> y <b>radio</b>. (Trabajadores saliendo de la fábrica, Lumière, 1895.)</div>
+<div class="box"><h4>Contra McLuhan</h4>Otros teóricos: siempre hay relación entre invento técnico e <b>impulsos sociales</b>. <b>Telégrafo óptico</b> (Claude Chappe, 1790): señales por postas con anteojo; proyecto ya conocido un siglo antes, pero faltaba la estructura social. La Revolución Francesa creó el <b>Estado Nación</b> que necesitaba comunicación rápida: unifica la República. Primer mensaje (victoria sobre los austriacos): París→Lille en 10 min (1.380 km/h).</div>
+</div>
+
+<h3>📷 Fotografía, 🎵 fonógrafo, ☎️ teléfono (diap. 89-100)</h3>
+<div class="grid w">
+<div class="box"><h4>📷 Fotografía</h4><ul><li><b>1826</b> Niépce: <i>Point de vue du Gras</i>, la foto más antigua conservada, desde su ventana; cámara oscura, <b>8 horas</b> de exposición, placa con betún de Judea.</li><li><b>1839</b> Daguerre: <b>daguerrotipo</b>, placas de cobre plateadas (reproducción manual y artesanal).</li><li><b>1888</b> George Eastman, <b>Kodak</b>: primera cámara de serie, película enrollada → fotografía de masas.</li><li>Eastman cambia la relación usuario-cámara: de uso <b>artístico</b> a <b>vida familiar</b> (nuevo canon fotográfico, C. Scolari).</li><li>Salto cualitativo: la luz de los objetos se registra; "la propia realidad" se impregna. Disimula la mediación → <b>efecto de objetividad</b>, potenciado en cine y TV.</li></ul></div>
+<div class="box"><h4>🎵 Fonógrafo y música</h4><ul><li><b>1877</b> Edison: máquina de oficina/"dictáfono".</li><li><b>1890</b> se colocan en lugares públicos para emitir música → revolución cultural sin proponérselo.</li><li><b>1888</b> Emile Berliner: <b>gramófono</b> (discos).</li><li>Fotografía y fonógrafo se repliegan al uso doméstico: vida privada burguesa, hogar como refugio.</li><li>Walkman, CD, videoclip, iPod, Napster/P2P, streaming: industria masiva, concentrada y multinacional; desafía propiedad intelectual y modelo de negocio.</li><li>Desde los 60 la música popular se vincula al idealismo juvenil y causas sociales (himnos generacionales); hoy se amplifica con streaming y redes, aunque se le achacan hedonismo, violencia, drogas o sexismo.</li></ul></div>
+<div class="box"><h4>☎️ Teléfono</h4><ul><li>Alexander Graham Bell lo patenta en <b>1876</b> pensando en usos <b>comerciales y profesionales</b>; luego, desde inicios del XX, uso privado y sociabilidad a distancia.</li><li>En <b>1880</b> se intenta transmitir <b>conciertos a distancia</b>; la gente duda (¿mejor ver el espectáculo con el público?).</li><li>Ciudades y suburbios lo convierten en <b>reactivador de la sociabilidad</b>: compensa la pérdida de entorno compartido.</li></ul></div>
+</div>
+<div class="note" style="max-width:480px;margin-top:10px"><b>Patrón común</b>Telégrafo, fotografía, fonógrafo y teléfono nacen con uso profesional/técnico y acaban con uso doméstico y social.</div>
+</section>
+
+<!-- ============ 1.4 ============ -->
+<section id="s14" style="--c:#1d4ed8">
+<h2>📰 1.4 El auge de los medios masivos <label><input type="checkbox" data-k="s14"> ✔ Lo domino</label></h2>
+<p class="src">Diapositivas 102-160 (el índice de la diap. 3 lo incluye como 1.4)</p>
+<div class="quote">Un medio masivo no nace solo cuando se inventa el aparato: depende de las <b>demandas y usos sociales</b>. Se define por la relación entre <b>posibilidades técnicas + representaciones sociales + relación particular con el público</b>.</div>
+<h3>¿En qué dirección evolucionan los medios?</h3>
+<div class="grid">
+<div class="box"><h4>① La mediación se individualiza</h4>De espectáculos públicos (cine, teatro, deporte) a espacios privados (TV, radio). Lo público se representa en la privacidad (se <b>ve</b>, no se <b>vive</b>). Se privatizan espacios públicos (walkman, consumo móvil).</div>
+<div class="box"><h4>② La noción de "medio" se difumina</h4>Se integran en las <b>industrias culturales</b>, que transmiten una visión del mundo social y comercializan audiencias. Internet = cambio radical. Ámbitos: prensa, radio, TV, redes, cine, cómic, música, literatura, arte, videojuegos, turismo, moda, juegos, software, microvídeos, blogs, publicidad.</div>
+</div>
+
+<h3>📰 La prensa (diap. 105-129)</h3>
+<div class="flow"><span class="st">Carta manuscrita (s. XV, mercaderes)</span><span class="ar">→</span><span class="st">Fogli d'avvisi (Venecia s. XVI-XVII)</span><span class="ar">→</span><span class="st">Gacetas (gazzetta)</span><span class="ar">→</span><span class="st">Prensa política y partidaria</span><span class="ar">→</span><span class="st">Penny press / masas</span><span class="ar">→</span><span class="st">Prensa seria</span></div>
+<div class="grid">
+<div class="box"><h4>Orígenes</h4>La <b>carta manuscrita</b> es el precursor (tráfico mercantil del s. XV entre mercaderes y banqueros). En Venecia, las <b>fogli d'avvisi</b> (folios plegados con mercancías, precios y sucesos curiosos), semanales. Costaban una moneda, la <b>gazzetta</b> → de ahí "gaceta". Un solo redactor, tono epistolar.</div>
+<div class="box"><h4>Censura y libertad</h4>Las hojas ganan influencia y opinión política → los gobernantes regulan, prohíben y crean publicaciones oficiales: nace la <b>censura</b>. <b>1789</b> Revolución Francesa: libertad de prensa y auge de publicaciones. <b>1804</b> Napoleón emperador: vuelve la censura. Pero la prensa ya era clave para la burguesía y el pensamiento ilustrado.</div>
+<div class="box"><h4>Prensa política y partidaria</h4>No pretende informar objetivamente: es <b>vehículo de opinión</b> de un grupo con una causa. Se pedía libertad de informar <b>parcialmente</b>. Apelaba más a emociones que a razón.</div>
+</div>
+<h4>Prensa popular y de masas</h4>
+<div class="grid">
+<div class="box"><h4>Condiciones (mediados s. XIX)</h4><ul><li>Fábricas demandan mano de obra → ciudades crecen.</li><li>Ampliación del sufragio → público ávido de ideas.</li><li>Alfabetización, concentración urbana, imprentas rápidas, bajo coste.</li></ul></div>
+<div class="box"><h4>4 factores técnicos</h4><b>A)</b> Telégrafo: acceso inmediato a lo remoto · <b>B)</b> Papel barato (derivados del algodón) y <b>rotativas</b> · <b>C)</b> <b>Ferrocarril</b>: más difusión · <b>D)</b> Venta <b>por número</b>, no suscripción.</div>
+<div class="box"><h4>Penny press</h4><b>1833</b> Benjamin H. Day: <i>The New York Sun</i>, para obreros recién alfabetizados, vendido en la calle por un penique. Crímenes, catástrofes, humor, sensacionalismo; títulos grandes y textos breves. <b>1835</b> <i>Herald</i> (J. G. Bennett): política y economía + "interés humano". Finales XIX: <i>New York World</i> (Pulitzer) y <i>Morning Journal</i> añaden color, fotos y tiras; disputa por la primicia.</div>
+</div>
+<div class="grid" style="margin-top:12px">
+<div class="note"><b>Es iniciativa empresarial</b>La prensa de masas busca beneficio, no es proyecto político ni profesional. Es precursora de la prensa "amarilla"/sensacionalista.</div>
+<div class="note pk"><b>Tabloide</b>Nombra el formato de papel. En España los diarios serios son tabloide; en el resto del mundo la prensa seria es "sábana" (más grande). España tiene poca tradición de tabloides sensacionalistas (a diferencia de Reino Unido o Alemania).</div>
+</div>
+<h4>✍️ Nace la redacción moderna y la pirámide invertida</h4>
+<div class="grid">
+<div class="box"><h4>Guerra de Secesión (1861-65)</h4>Primeros conflictos con <b>corresponsales</b>; telégrafo. Prisa por transmitir antes que la competencia. La prensa deja de ser órgano partidario y pasa a <b>resumir y sintetizar</b>.</div>
+<div class="box"><h4>Orden de importancia</h4>Los cables ordenan datos por importancia. Los operadores telegráficos para evitar tumultos: cada periodista envía el primer párrafo, luego otra ronda con el segundo. Así se jerarquiza.</div>
+<div class="box fill"><h4>▽ Pirámide invertida</h4>El núcleo de la información al principio y detalles decrecientes después. Es el <b>ABC</b> de la escritura periodística.</div>
+</div>
+<p>Distintos estilos coexisten hoy: informativo y riguroso, literario, sensacionalista…</p>
+<h4>Prensa seria y de prestigio</h4>
+<div class="grid">
+<div class="box"><h4>Críticas y respuesta</h4>Tocqueville o Dickens acusan a la prensa de masas de chismosa y de apuntar a los instintos bajos. A fines del XIX <i>The New York Times</i> y <i>New York World</i> (Pulitzer) se dirigen a un lector de <b>clase media</b>: nace la prensa "seria" o de "prestigio".</div>
+<div class="box"><h4>Pulitzer</h4>La prensa es una institución fundamental con <b>responsabilidad social y moral</b>. Fomenta una profesión que informa objetivamente con marco <b>deontológico</b>. Los diarios respetables actuales son sus herederos.</div>
+<div class="box"><h4>Prensa y poder hoy</h4>Siempre fue adversaria real o potencial del poder. Progreso hacia más libertad (con percances: censura, tasas). La institucionalización en el mercado es una forma de control: el periódico-empresa sufre más presiones. Fuerte descenso de la lectura impresa por Internet.</div>
+</div>
+<h4>Otros medios impresos</h4>
+<div class="grid">
+<div class="box"><h4>Variedad</h4>Teatro, poemas, panfletos, cómics, prospectos, mapas, carteles, partituras. <b>Revista</b>: periodicidad (semanal, mensual); principios del XIX; intereses domésticos y culturales; gran valor comercial.</div>
+<div class="box"><h4>Fragmentación</h4>En el XIX eran más masivas; ahora hay nichos con audiencias reducidas pero <b>más fieles</b> (viajes de aventura, low cost; revistas de cada consola).</div>
+<div class="box"><h4>Publicaciones alternativas</h4>Autoedición por ordenador y fotocopiadoras a finales de los 80. <b>Fanzines</b> (series de TV, ciencia ficción) y publicaciones políticas con noticias alternativas.</div>
+</div>
+
+<h3>🎬 El cine (diap. 130-139)</h3>
+<div class="grid">
+<div class="box"><h4>Características</h4><ul><li>Nace como espectáculo puro, atracción de feria centrada en lo técnico.</li><li>La distribución en <b>salas</b> determina la industria (Hollywood y <b>star system</b>, que influirá en la TV).</li><li>Gramática artística siempre conectada a la emoción; conviven <b>espectáculo y relato</b>.</li><li>Cine e identidad: <b>proyección e identificación</b>.</li></ul></div>
+<div class="box"><h4>Orígenes</h4>Finales del XIX, novedad tecnológica con contenido antiguo (historias, espectáculos, musicales, dramas, humor). <b>1891</b> Edison: <b>cinetoscopio</b> (visor individual). <b>1895</b> hermanos <b>Lumière</b>: <b>cinematógrafo</b> (proyección colectiva). No fue un salto técnico, sino una <b>nueva concepción</b> de la relación con el público. En los Lumière están los gérmenes de la <b>narración cinematográfica</b>.</div>
+<div class="box"><h4>Lenguaje</h4>Primeros filmes: lenguaje <b>teatral</b> (cámara = espectador en sala, imagen estática). <b>Griffith</b> y luego <b>Hitchcock</b> dan forma al lenguaje: mezclan planos de distinto tamaño y ángulos.</div>
+</div>
+<div class="grid" style="margin-top:12px">
+<div class="note bl"><b>Cine mudo</b>Participación intensa del público: comentarios, risas, gritos, silbidos, aplausos → espectáculo popular. Heredero de la fiesta popular.</div>
+<div class="note pk"><b>Cine sonoro (años 30)</b>Impone la <b>escucha silenciosa</b> del teatro; el resto de la sala reprime la participación. De la comunicación colectiva a la <b>individual y privada</b>.</div>
+<div class="note gn"><b>Soft power</b>El cine comercial no está libre de ideología. Las "americanadas" consolidan el <b>poder blando</b> de EE.UU. (influir mediante medios culturales e ideológicos).</div>
+</div>
+<div class="flow"><span class="st">1 Propaganda (alcance, realismo, emoción)</span><span class="ar">→</span><span class="st">2 Grandes estudios de Hollywood (réplica europea: nouvelle vague, neorrealismo italiano)</span><span class="ar">→</span><span class="st">3 Show-business para el gran público</span></div>
+
+<h3>📻 La radio (diap. 140-150)</h3>
+<div class="grid">
+<div class="box"><h4>Rasgos</h4><ul><li>Nace ya como medio de masas, orientado a espectáculo y entretenimiento.</li><li>Estructura ritos y espacios sociales; nuevas formas de público: <b>voz/emoción</b>.</li><li>Institucionalización: empresa o Estado; la <b>publicidad</b> como modelo de ingreso (comercialización de audiencias).</li><li>Propaganda: lo emocional, inmediato y de compañía/pertenencia se radicaliza.</li></ul></div>
+<div class="box"><h4>Radio y TV: rasgos comunes</h4>~90 y ~60 años de historia como medios masivos. Crecieron de tecnologías previas (teléfono, telégrafo, foto fija, sonido grabado). <b>Fidler</b>: "mediamorfosis" (los medios ni se crean ni se destruyen, se transforman). Alta <b>regulación/licencias</b>, distribución <b>centralizada</b> desde grandes ciudades con poco retorno. Innovación única: <b>imágenes y sonidos en tiempo real</b>, "ventana al mundo" en vivo.</div>
+</div>
+<h4>De la radiotelegrafía a la radiodifusión</h4>
+<div class="flow"><span class="st">Marconi: militar y comercial (punto a punto)</span><span class="ar">→</span><span class="st">1916 idea de uso doméstico (uno a múltiples)</span><span class="ar">→</span><span class="st">1922: 450 emisoras en 8 meses en EE.UU.</span><span class="ar">→</span><span class="st">Lógica comercial, unidireccional</span></div>
+<div class="grid">
+<div class="box"><h4>Radioaficionados → comercial</h4>Aficionados construían sus aparatos pensando en comunicación <b>libre, instantánea, reversible</b> (múltiples puntos). Pasa a <b>uno a múltiples puntos, unidireccional</b>.</div>
+<div class="box"><h4>Escucha familiar → individual</h4>Entreguerras: <b>escucha familiar</b> (equipos grandes y caros; la familia se congrega; la audición hablada del cine pasa a la radio). El <b>transistor</b> abarata y reduce → radio portátil, <b>escucha individual</b>, segmentación de programación (juveniles, mujeres, noticias, infantiles). Relación <b>personal, íntima y móvil</b>.</div>
+<div class="box"><h4>Radio frente a la TV</h4>Se diferenció: da voz a minorías y músicas sin hueco en la tele. Más barata y flexible en producción y consumo; se combina con otras actividades. Floreció tras la TV, aunque ya no tiene la audiencia de los años 40.</div>
+</div>
+
+<h3>📺 La televisión (diap. 151-160)</h3>
+<p><b>Medio englobador</b>: aumenta inmediatez, inmersión y emoción de la radio; efecto globalizador.</p>
+<div class="tblw"><table><tr><th></th><th>PALEOTELEVISIÓN (1950-1980)</th><th>NEOTELEVISIÓN (1980-hoy)</th></tr>
+<tr><td>Programación</td><td>Lineal, horarios fijos</td><td>No lineal y a demanda</td></tr>
+<tr><td>Control y diversidad</td><td>Centralizado por grandes cadenas nacionales</td><td>Descentralizada: cable, streaming, muchos canales</td></tr>
+<tr><td>Audiencia</td><td>Familia, consumo conjunto</td><td>Segmentada, contenido especializado</td></tr>
+<tr><td>Contenido</td><td>Formal, educativo, informativo</td><td>Entretenimiento (reality, series, concursos)</td></tr>
+<tr><td>Interacción</td><td>Pasiva</td><td>Mayor participación (teléfono, Internet, redes)</td></tr></table></div>
+<div class="grid" style="margin-top:12px">
+<div class="box"><h4>Historia técnica</h4>Iconoscopio (Farnsworth y Zworykin). Primeras emisiones públicas: <b>BBC 1927</b>; <b>CBS y NBC 1930</b> (sistemas mecánicos, sin horario regular). Después: tubo de rayos catódicos, <b>color</b> (inventado en los 50, TVE 1977), <b>teletexto</b> (finales 80), TV privadas y satélite (España, 90), <b>TDT</b>.</div>
+<div class="box"><h4>Papel social</h4>El <b>más masivo</b> de los medios (penetración, tiempo, popularidad). Principal fuente de noticias; canal político-ciudadano (sobre todo en elecciones); educativo; principal canal publicitario. Intimidad con presentadores/actores. Fragmentación parcial (TDT, canales temáticos). Su atractivo: <b>congrega a gente para compartir experiencias comunes</b>. Simultaneidad: informativos, deportes, entretenimiento.</div>
+</div>
+<h4>🧠 Neil Postman y "Divertirse hasta morir" (1985)</h4>
+<div class="grid">
+<div class="box"><h4>Tesis</h4>Aplica la ecología de los medios (McLuhan). La TV, a diferencia de la imprenta, <b>convierte toda información en entretenimiento</b>: trivializa y fragmenta temas serios; prioriza espectáculo e imagen sobre el contenido. Era de la <b>tipografía</b> (pensamiento crítico, lógico, analítico) vs. era de la <b>TV</b> (gratificación instantánea, pensamiento superficial). Hoy más vigente: memes, vídeos virales, noticias cortas, redes y streaming.</div>
+<div class="box fill" style="--c:#7f1d1d"><h4>Orwell vs. Huxley</h4><ul><li>Orwell (<i>1984</i>): opresión <b>externa</b>, prohibir libros, ocultar la verdad, cultura cautiva, control por el <b>dolor</b>.</li><li>Huxley (<i>Un mundo feliz</i>): amamos la opresión; nadie querría leer; demasiada información → pasividad; la verdad ahogada en irrelevancia; cultura de trivialidades; control por el <b>placer</b>.</li><li>Postman: el presente se parece más a <b>Huxley</b>.</li></ul></div>
+</div>
+</section>
+
+<!-- ============ LINEA DEL TIEMPO ============ -->
+<section id="tiempo" style="--c:#0f766e">
+<h2>⏳ Línea del tiempo (todas las fechas del tema)</h2>
+<p class="src">Desliza horizontalmente. Reúne las fechas de las diapositivas 39-160 y 208.</p>
+<ul class="tl">
+<li><b>1450-56</b>Gutenberg imprime la Biblia con tipos móviles</li>
+<li><b>s. XV</b>Cartas manuscritas entre mercaderes (precursor de la prensa)</li>
+<li><b>s. XVI-XVII</b>Fogli d'avvisi en Venecia → gacetas</li>
+<li><b>1789</b>Revolución Francesa: libertad de prensa</li>
+<li><b>1790</b>Chappe: telégrafo óptico</li>
+<li><b>1804</b>Napoleón emperador: vuelve la censura</li>
+<li><b>1826</b>Niépce: primera foto conservada (8 h de exposición)</li>
+<li><b>1833</b>The New York Sun: penny press</li>
+<li><b>1835</b>New York Herald (Bennett)</li>
+<li><b>1839</b>Daguerrotipo</li>
+<li><b>1861-65</b>Guerra de Secesión: corresponsales y pirámide invertida</li>
+<li><b>1876</b>Bell patenta el teléfono</li>
+<li><b>1877</b>Edison: fonógrafo</li>
+<li><b>1880</b>Primer intento de conciertos por teléfono</li>
+<li><b>1888</b>Kodak (Eastman) · gramófono (Berliner)</li>
+<li><b>1890</b>Fonógrafos en lugares públicos</li>
+<li><b>1891</b>Edison: cinetoscopio</li>
+<li><b>1895</b>Lumière: cinematógrafo</li>
+<li><b>1916</b>Idea de radiodifusión doméstica</li>
+<li><b>1922</b>450 emisoras en EE.UU. en 8 meses</li>
+<li><b>1927</b>BBC: primeras emisiones públicas de TV</li>
+<li><b>1930</b>CBS y NBC · cine sonoro (década)</li>
+<li><b>1964</b>Eco: Apocalípticos e integrados</li>
+<li><b>1967</b>Milgram: mundo pequeño</li>
+<li><b>1977</b>TVE en color</li>
+<li><b>1980</b>Eco: El nombre de la rosa</li>
+<li><b>1985</b>Postman: Divertirse hasta morir</li>
+<li><b>1994</b>Seis grados de Kevin Bacon</li>
+<li><b>2002</b>El Siglo del Yo (BBC)</li>
+</ul>
+</section>
+
+<!-- ============ 2.1 ============ -->
+<section id="s21" style="--c:#c2410c">
+<h2>🏭 2.1 Las bases: el cambio del s. XIX al XX <label><input type="checkbox" data-k="s21"> ✔ Lo domino</label></h2>
+<p class="src">Diapositivas 161-172</p>
+<div class="grid">
+<div class="box"><h4>① La economía como fenómeno social de referencia</h4><ul><li>Auge de la burguesía</li><li>Individuo → producción</li><li>Propiedad, riqueza y privacidad</li><li>Auge de las grandes urbes</li><li>Anonimato y formalización</li></ul></div>
+<div class="box"><h4>② Del capitalismo de producción al de consumo</h4><ul><li>Colapso del modelo basado en producción</li><li>Expansión social del ocio</li><li>Separación de capital y producción: economía financiera</li><li>Desarrollo tecnológico: se amplía el tiempo de vida social</li><li>La urbe, centro cultural y de ocio</li><li>Reorientación hacia el consumo</li></ul></div>
+<div class="box"><h4>③ Auge tecnológico y mito del progreso</h4><ul><li>Ciencia → Tecnología → Economía → Sociedad</li><li>La tecnología adapta la vida social a producción y consumo</li><li>Creencia en el progreso ilimitado</li><li>El futuro como territorio a colonizar</li><li>Tecnología, ocio y espectáculo</li></ul></div>
+<div class="box"><h4>④ Cambios en el sujeto social</h4><ul><li>Crisis de la concepción tradicional <b>"prometeica"</b></li><li>Pérdida del "encantamiento"</li><li>Tensiones sociales</li><li>Hacia una concepción <b>"dionisíaca"</b> de la vida y la identidad</li></ul></div>
+</div>
+<div class="flow"><span class="st">Ciencia</span><span class="ar">→</span><span class="st">Tecnología</span><span class="ar">→</span><span class="st">Economía</span><span class="ar">→</span><span class="st">Sociedad</span></div>
+<h3>👥 La llegada de las masas (diap. 167-172)</h3>
+<p>Durante el XIX las masas ganan protagonismo político y social por tres vías:</p>
+<div class="grid s">
+<div class="sq" style="--c:#c2410c"><span class="e">✊</span><b>Convulsiones políticas</b>Revoluciones nacionalistas, anarquismo, revolución soviética.</div>
+<div class="sq" style="--c:#ea580c"><span class="e">🏙️</span><b>Cambios socioeconómicos</b>Grandes urbes, cinturones industriales, masas obreras.</div>
+<div class="sq" style="--c:#f97316"><span class="e">🎪</span><b>Nuevos espectáculos</b>Cine, radio, exposiciones y ferias internacionales.</div>
+</div>
+<div class="grid" style="margin-top:12px">
+<div class="box"><h4>De dónde sale la investigación</h4>Prejuicio popular + teorización social = sustrato de la investigación sobre medios. Todas las interpretaciones (positivas o negativas) aceptaban que los medios ejercían <b>fuerte influencia</b>, por el concepto de <b>"masa"</b> como receptora.</div>
+<div class="box"><h4>Sociedad de masas</h4>Concepto completo tras la II Guerra Mundial, ideas desde finales del XIX. Describe la sociedad moderna e industrial: población en ciudades, trabaja en líneas de producción, se siente <b>alienada y reemplazable</b>. Primeros usos con connotación <b>negativa</b>: gente común, sin educación, ignorante, potencialmente irracional y violenta.</div>
+</div>
+<h4>La masa: concepción negativa vs. positiva</h4>
+<div class="grid">
+<div class="box"><h4>Rasgos definitorios</h4><ul><li><b>Multitud numerosa y dispersa</b>, sin contacto directo</li><li><b>Desestructurada</b>: sin organización ni jerarquías</li><li><b>Sin identidad propia</b>: no genera pertenencia</li><li><b>Cohesionada por la emoción</b></li><li><b>Temporalidad limitada</b>: presente, sin continuidad</li><li><b>Heterogénea en origen, homogénea en conducta</b></li></ul></div>
+<div class="box" style="--c:#b91c1c"><h4>😠 Concepción negativa</h4><span class="chip" style="--c:#b91c1c">Alienante</span><span class="chip" style="--c:#b91c1c">Instintiva-irracional</span><span class="chip" style="--c:#b91c1c">Manipulable</span><span class="chip" style="--c:#b91c1c">Simplificadora</span><span class="chip" style="--c:#b91c1c">Dogmática</span><span class="chip" style="--c:#b91c1c">Sin conciencia histórica</span><span class="chip" style="--c:#b91c1c">Bajo nivel cultural</span><span class="chip" style="--c:#b91c1c">Irresponsable</span><span class="chip" style="--c:#b91c1c">Ciega</span><span class="chip" style="--c:#b91c1c">Infantil</span></div>
+<div class="box" style="--c:#15803d"><h4>😊 Concepción positiva</h4><span class="chip" style="--c:#15803d">Anti-elitista</span><span class="chip" style="--c:#15803d">Instintiva</span><span class="chip" style="--c:#15803d">Imprevisible</span><span class="chip" style="--c:#15803d">Renovadora</span><span class="chip" style="--c:#15803d">Irreprimible</span><span class="chip" style="--c:#15803d">Creativa</span><span class="chip" style="--c:#15803d">Asociada a la cultura popular</span><span class="chip" style="--c:#15803d">Coherente</span><span class="chip" style="--c:#15803d">Juvenil</span><span class="chip" style="--c:#15803d">Transformadora</span></div>
+</div>
+<div class="note" style="max-width:520px;margin-top:10px"><b>⚠️ Ojo</b>La diapositiva 170 mezcla ambas listas de adjetivos sin separarlas visualmente. Las he agrupado por su sentido (positivo/negativo). Si en clase se clasifican distinto, prevalece la del profesor.</div>
+<h3>De la sociedad de masas a la cultura de masas (diap. 171-172)</h3>
+<div class="grid">
+<div class="box"><h4>De masas de conflicto a masas festivas</h4><ul><li>Economía de consumo</li><li>Importancia creciente del ocio</li><li>Foco en el individuo</li></ul></div>
+<div class="box"><h4>De sociedad a cultura de masas</h4><ul><li>De la cultura popular a la cultura de masas</li><li>Individualismo, tribalismo y cultura de masas</li></ul></div>
+<div class="box"><h4>El sujeto-masa impone</h4><ul><li><b>Democratización del gusto</b> (imitación de las élites)</li><li>Fusión entre <b>individualización e indiferenciación</b></li></ul></div>
+</div>
+<div class="flow"><span class="st">Individualismo</span><span class="ar">+</span><span class="st">Tribalismo</span><span class="ar">+</span><span class="st">Masa</span><span class="ar">+</span><span class="st">Consumo</span><span class="ar">=</span><span class="st" style="background:#9a3412">Cultura de masas → SOCIEDAD INDIVIDUALISTA DE MASAS</span></div>
+</section>
+
+<!-- ============ 2.2 ============ -->
+<section id="s22" style="--c:#c2410c">
+<h2>👥 2.2 Primeras perspectivas sobre medios y sociedad <label><input type="checkbox" data-k="s22"> ✔ Lo domino</label></h2>
+<p class="src">Diapositivas 173-187</p>
+<div class="quote">El siglo XX es "la <b>primera edad de los medios masivos</b>". En las 2-3 primeras décadas, la influencia de los medios generó <b>fascinación y alarma</b>. Tres cuestiones:</div>
+<div class="grid s">
+<div class="sq" style="--c:#c2410c"><span class="e">⚡</span><b>① PODER</b>de los "nuevos" medios</div>
+<div class="sq" style="--c:#ea580c"><span class="e">🧩</span><b>② INTEGRACIÓN</b> o desintegración social</div>
+<div class="sq" style="--c:#f97316"><span class="e">🎓</span><b>③ ILUSTRACIÓN</b> pública: mejorar o destruir</div>
+</div>
+<h3>⚡ ① El poder de los medios (diap. 175-177)</h3>
+<div class="grid">
+<div class="box"><h4>Prensa popular</h4>Gran impacto y penetración. Financiada con <b>publicidad</b>, noticias <b>sensacionalistas</b>. Propiedad concentrada en pocos magnates (<b>W. R. Hearst, J. Pulitzer</b>). Ejemplo ilustrado: el hundimiento del <b>"Maine"</b>.</div>
+<div class="box"><h4>Propaganda</h4><b>I Guerra Mundial</b>: prensa y cine al servicio de los objetivos bélicos. Refuerzo con la URSS y la <b>Alemania nazi</b>, que legitimaron gobiernos totalitarios con propaganda.</div>
+<div class="box"><h4>Publicidad de masas</h4>Se creía efectiva para <b>moldear opinión</b> e influir en el comportamiento.</div>
+</div>
+<h3>🧩 ② Integración social (diap. 178-181)</h3>
+<div class="grid">
+<div class="box"><h4>La gran transformación</h4>De la vida rural lenta, tradicional y comunitaria a la <b>urbana</b> acelerada y secular. La teoría social pidió <b>nuevas formas de integración</b> frente a industrialización y urbanización. Años 20: electricidad, teléfono, automóvil, cinematógrafo, prensa, radio, deporte, moda y publicidad.</div>
+<div class="box"><h4>Visión negativa</h4>Inmigración europea masiva a EE.UU. → preguntas sobre cohesión. Cultura popular ligada a lo negativo: criminalidad e inmoralidad; y a lo individualizante: soledad, pérdida de creencias colectivas. Crimen, prostitución, pobreza y dependencia se asociaron con <b>anonimato, aislamiento e incertidumbre</b>. Se señalaba a prensa, cine, música, libros, revistas y cómics como fomentadores del crimen, declive moral, desarraigo e impersonalidad.</div>
+<div class="box"><h4>Visión positiva</h4>Los medios como fuerza para una <b>nueva cohesión</b>: conectar individuos dispersos en una experiencia compartida de lo <b>local, urbano y nacional</b>.</div>
+</div>
+<h3>🎓 ③ Ilustración pública (diap. 182-184)</h3>
+<div class="grid">
+<div class="box"><h4>Medios educadores</h4>Nueva fuerza de ilustración, complementando <b>escolarización universal, bibliotecas, popularización de la educación</b>. Los reformistas políticos veían potencial: propagar información, exponer la <b>corrupción política</b>, entretenimiento inofensivo.</div>
+<div class="box"><h4>Profesionalización</h4>Periodistas con <b>códigos éticos</b>; se reconoce la labor democrática. Radios europeas de los años <b>20 y 30</b> con misión cultural, educativa e informativa, y de promover la <b>identidad y unidad nacional</b>.</div>
+<div class="box"><h4>Debate vigente</h4>Los medios son empresas: priorizan el <b>entretenimiento</b> por su valor de mercado frente a contenidos educativos o artísticos.</div>
+</div>
+<h3>🐐 Los medios como chivo expiatorio (diap. 185-187)</h3>
+<div class="grid">
+<div class="box fill" style="--c:#9a3412"><h4>Pánicos morales</h4>Oleadas de alarma: reacción de rechazo a un fenómeno sociocultural o colectivo percibido como amenaza a los valores y al estilo de vida. Constante: acusar a los medios de percepciones negativas, sobre todo por sus representaciones del <b>crimen, sexo y violencia</b>.</div>
+<div class="box"><h4>Nuevos males atribuidos</h4><b>Social:</b> protestas políticas violentas, xenofobia, declive de la democracia (apatía y cinismo). <b>Individual:</b> depresión, codicia, obesidad (y su opuesto), lasitud.</div>
+<div class="box"><h4>Hoy: Internet, redes y móviles</h4>Sospechosos de generar <b>adicciones</b>, fomentar violencia y odio, y de dar cobijo a pornografía infantil o terrorismo. <b>Paradoja</b>: son los propios medios los que dan cobertura a estos "pánicos".</div>
+</div>
+</section>
+
+<!-- ============ 3.1 ============ -->
+<section id="s31" style="--c:#7e22ce">
+<h2>🎭 3.1 Del folklore a la cultura masiva <label><input type="checkbox" data-k="s31"> ✔ Lo domino</label></h2>
+<p class="src">Diapositivas 188-206</p>
+<div class="quote">Los medios se han interpretado como herramientas <b>educativas y democratizadoras</b> y como fuentes de <b>alarma social</b>. De ahí se pasa a la <b>cultura de masas</b> como sistema cultural en sí mismo. Bloque 3: del <b>folklore</b> (local, tradicional) a la <b>cultura masiva</b> (producida, distribuida y consumida a gran escala) y la clasificación de <b>Umberto Eco</b>.</div>
+<h3>Tres conceptos que no hay que mezclar</h3>
+<div class="grid">
+<div class="box"><h4>🌟 Cultura popular</h4>Conjunto de ideas, símbolos, productos y prácticas que captan el gusto de la mayoría. Es el <b>mainstream</b>. Global desde mediados del XX (medios, Internet, redes). Busca ser <b>accesible</b> sin importar nivel educativo → criticada como superficial o banal. Describe <b>qué contenidos</b> circulan y arraigan. Los <b>estudios culturales</b> la han puesto en valor.</div>
+<div class="box"><h4>🪕 Folklore</h4>Tradiciones y expresiones de comunidades <b>concretas, locales o preindustriales</b>: relatos, canciones, danzas, refranes, costumbres y creencias, transmitidos de generación en generación, generalmente por <b>vía oral</b>. Identidades colectivas acotadas, ligadas a historia y memoria de un pueblo.</div>
+<div class="box"><h4>🏭 Cultura de masas</h4>No es un contenido concreto: es el <b>proceso</b> por el que la cultura se produce, distribuye y consume en grandes cantidades. Aparece con prensa, cine, radio, TV y hoy plataformas. <b>Producción industrial y mercantilización</b>; millones acceden a los mismos productos a la vez. Explica el <b>mecanismo de difusión</b>.</div>
+</div>
+<div class="grid" style="margin-top:12px">
+<div class="note"><b>Contracultura</b>Critica la cultura de masas por consumista, superficial o sensacionalista. Aun así es pieza central de la vida cotidiana: moldea gustos, lenguajes y formas de relacionarnos.</div>
+<div class="note pk"><b>🧬 Meme</b>Unidad mínima de transmisión cultural (ideas, símbolos, prácticas), de mente a mente por escritura, habla, gestos, rituales y otros fenómenos imitables.</div>
+<div class="note gn"><b>Regla rápida</b>Popular = <b>QUÉ</b> contenidos. Masas = <b>CÓMO</b> se produce y difunde. Folklore = <b>local y oral</b>.</div>
+</div>
+<h3>Tres visiones de la cultura de masas (diap. 196-197)</h3>
+<div class="grid">
+<div class="box" style="--c:#b91c1c"><h4>👎 Negativa A · Elitista</h4><b>José Ortega y Gasset, T. S. Eliot</b>. La cultura para las masas genera una sociedad de <b>gustos vulgares</b>, se pierde sensibilidad artística y literaria; ausencia de referentes morales o culturales sólidos; la cultura comercial sustituye cualquier jerarquía o autoridad intelectual.</div>
+<div class="box" style="--c:#b91c1c"><h4>👎 Negativa B · Marxista / industria cultural</h4>La cultura de masas sirve al <b>mercado</b> y a la lógica capitalista. Mantiene a la población en <b>pasividad y conformismo</b>, fomenta el consumo en vez de la reflexión. El ciudadano = consumidor; refuerza valores individualistas y competitivos del liberalismo económico.</div>
+<div class="box" style="--c:#15803d"><h4>👍 Positiva · Liberal</h4>Fenómeno <b>democratizador</b>: acceso a bienes culturales antes reservados a élites. Educación, tiempo libre y bienes asequibles (libros de bolsillo, música en streaming). Aunque lo más popular no siempre es lo más sofisticado o de más calidad artística.</div>
+</div>
+<div class="note bl" style="max-width:560px;margin-top:10px"><b>🎬 Recurso: El Siglo del Yo (The Century of the Self)</b>BBC, 2002 · Adam Curtis · 240 min · Reino Unido · inglés. Cómo los poderosos han usado las teorías de <b>Freud</b> (y Edward Bernays) para controlar a las "peligrosas" masas en la democracia de masas.</div>
+<h3>Alta cultura vs. cultura popular (diap. 199-206)</h3>
+<div class="box"><h4>Alta cultura</h4>Productos culturales (sobre todo arte) de la <b>más alta estima</b>; popularmente, la cultura de una élite (aristocracia). Suele producirse en periodos avanzados de sociedades sofisticadas y urbanas (Grecia, Roma, Renacimiento, Europa desde el XIV). Se compone sobre todo de <b>arte culto</b>: literatura, algunas artes visuales (pintura) y artes escénicas tradicionales (incluido algún cine).</div>
+<div class="tblw" style="margin-top:10px"><table><tr><th>Ámbito</th><th>Culto</th><th>Popular / de masas</th></tr>
+<tr><td>Arte</td><td>Arte culto (pintura…)</td><td><b>Arte pop</b>: desafía el arte culto usando publicidad, cómics, objetos mundanos</td></tr>
+<tr><td>Novela</td><td>Novela culta</td><td>Novela popular y de género: ciencia ficción, policial, terror, folletín, rosa, fantasía heroica</td></tr>
+<tr><td>Música</td><td><b>Música culta</b> (término paraguas): tradición con estructuración, teorización compleja y escritura musical; clásica moderna y contemporánea (experimental, minimalista, electrónica), algunas formas de jazz</td><td>Música popular</td></tr>
+<tr><td>Cine</td><td><b>Cine culto / arte / de autor / independiente</b>: serio, independiente, mercado de nichos; cualidades formales distintas al mainstream de Hollywood; realismo social, énfasis en la expresividad del director, tramas sobre pensamientos y sueños; festivales y cines selectos; sin grandes presupuestos ni efectos ni campañas</td><td><b>Blockbusters</b>, mainstream de Hollywood</td></tr></table></div>
+</section>
+
+<!-- ============ 3.2 ============ -->
+<section id="s32" style="--c:#7e22ce">
+<h2>🦸 3.2 Apocalípticos e integrados <label><input type="checkbox" data-k="s32"> ✔ Lo domino</label></h2>
+<p class="src">Diapositivas 207-219</p>
+<div class="box"><h4>👤 Umberto Eco (1932-2016)</h4>Filósofo, semiólogo, crítico cultural y novelista italiano, nacido en <b>Alessandria (Piamonte)</b>. Doctor en Filosofía en <b>Turín</b> (tesis sobre la estética en Santo Tomás). Comentarista en la <b>RAI</b>; clases de Estética en Turín y Milán; en los 60 consolida su fama en teoría de la comunicación, cultura de masas y semiótica. Cátedra en <b>Bolonia</b>. Fama mundial por <i>El nombre de la rosa</i> (1980). Obra clave: <b>Apocalípticos e integrados (1964)</b>. Fue el <b>primero</b> en organizar las teorías de la comunicación de masas.</div>
+<h3>Dos polos</h3>
+<div class="grid">
+<div class="box fill" style="--c:#991b1b"><h4>☠️ APOCALÍPTICOS</h4>Ven en prensa, radio, TV y cultura popular una <b>amenaza</b> para la sensibilidad artística y la autonomía del pensamiento. La cultura de masas <b>uniformiza</b>, empobrece el arte y convierte a los ciudadanos en <b>consumidores pasivos</b>. Visión elitista o influida por el <b>marxismo</b>: los medios son herramientas del capitalismo para manipular y dominar.</div>
+<div class="box fill" style="--c:#166534"><h4>🌈 INTEGRADOS</h4>Postura <b>optimista</b>. Democratiza el acceso a información y vida pública; las clases populares disfrutan de expresiones artísticas; fomenta la <b>igualdad cultural</b>. Los medios, motor de progreso: unifican sensibilidades y abren nuevas posibilidades de conocimiento.</div>
+</div>
+<div class="grid" style="margin-top:12px">
+<div class="box" style="--c:#b91c1c"><h4>👎 Críticas a la cultura de masas</h4><ul><li>Evita la innovación para no incomodar a ningún sector</li><li>Globaliza y <b>borra identidades locales</b></li><li>Favorece conformismo y pasividad</li><li>Sometida a la <b>lógica del mercado</b>: ofrece solo lo que vende y sugiere qué desear</li><li>Trivializa el arte, imita sus formas sin originalidad</li><li>Destruye la reflexión a favor de emociones rápidas</li></ul></div>
+<div class="box" style="--c:#15803d"><h4>👍 Ventajas</h4><ul><li>Participación cultural en <b>igualdad de condiciones</b></li><li>Acceso a información de quienes estaban marginados</li><li>Fomenta curiosidad y conocimiento</li><li>Reduce diferencias de clase con un <b>gusto compartido</b></li><li>Renovación cultural: nuevos lenguajes artísticos y realidades antes inaccesibles</li></ul></div>
+</div>
+<h3>⚖️ La postura intermedia de Eco</h3>
+<div class="grid">
+<div class="box"><h4>Contra los apocalípticos</h4>Se aferran a un modelo cultural <b>obsoleto</b>, basado solo en la cultura escrita y las "artes superiores".</div>
+<div class="box"><h4>Contra los integrados</h4>Carecen de <b>espíritu crítico</b>; no cuestionan los intereses políticos y económicos tras la industria cultural.</div>
+<div class="box fill"><h4>Conclusión</h4>Ni condenar en bloque ni aceptar sin reservas: analizar <b>cada producto caso por caso</b> (origen, intenciones, recepción social).</div>
+</div>
+<h3>🦸 Ejemplo estrella: Superman</h3>
+<div class="grid">
+<div class="sq" style="--c:#1d4ed8"><span class="e">🦸</span><b>Dualidad</b>Lo <b>extraordinario</b> (alienígena invencible) + lo <b>cotidiano</b> (Clark Kent: periodista tímido, torpe, ignorado). El lector se ve en Kent y fantasea con quitarse el traje gris de oficinista.</div>
+<div class="sq" style="--c:#b91c1c"><span class="e">🔁</span><b>Fórmula fija</b>Villano amenaza → Superman aparece → lo derrota → todo vuelve a la normalidad. No envejece, no evoluciona; si muere, resucita (como todo mito). Como el cuento que los niños piden oír igual.</div>
+<div class="sq" style="--c:#7e22ce"><span class="e">🧱</span><b>Mensaje ideológico</b>Podría transformar la sociedad, pero solo atrapa ladrones, salva Metrópolis, protege la <b>propiedad privada</b>. El mal es puntual; el bien, gestos individuales. Sin cuestionar las estructuras.</div>
+<div class="sq" style="--c:#0f766e"><span class="e">🧲</span><b>Conclusión</b>Un cómic infantil es un <b>vehículo ideológico poderoso</b>: accesible, seductor, pero conservador y repetitivo; enseña a conformarse con el orden existente.</div>
+</div>
+<h3>5 ideas clave de los productos de la cultura de masas (diap. 218)</h3>
+<div class="grid s">
+<div class="sq" style="--c:#7e22ce"><span class="e">👨‍👩‍👧‍👦</span><b>1 Gran público</b>Atraer a la mayoría; accesibles y comprensibles.</div>
+<div class="sq" style="--c:#9333ea"><span class="e">🏭</span><b>2 Producción industrial y fórmulas estables</b>En serie; esquemas repetidos que garantizan éxito.</div>
+<div class="sq" style="--c:#a855f7"><span class="e">❓</span><b>3 Prestigio cuestionado</b>Triviales frente a la "alta cultura".</div>
+<div class="sq" style="--c:#7e22ce"><span class="e">💵</span><b>4 Finalidad comercial</b>Se producen para vender y generar beneficios.</div>
+<div class="sq" style="--c:#9333ea"><span class="e">🟰</span><b>5 Estandarización</b>Homogeneizan gustos y reducen la diversidad.</div>
+</div>
+<div class="grid" style="margin-top:12px">
+<div class="note bl"><b>🎸 The Four Chord Song (2008)</b>The Axis of Awesome: muchos grandes éxitos siguen la misma "receta" de 4 acordes (como la "receta de la Coca-Cola"). Ejemplo de estandarización.</div>
+<div class="note pk"><b>#bonustrack</b>Documental <i>Todo es un remix</i>: Memes (15:22) · Los tres elementos (31:08).</div>
+</div>
+</section>
+
+<!-- ============ REPASO ============ -->
+<section id="repaso" style="--c:#be123c">
+<h2>🧠 Repaso: tarjetas de memoria</h2>
+<p class="src">Contesta mentalmente y toca para comprobar. Los botones de arriba (👁️) muestran u ocultan todas las respuestas.</p>
+<div class="grid">
+<div class="flip" style="--c:#be123c"><div class="q">Las 3 diferencias entre comunicación de masas y las demás</div><div class="a">Fuente (organización), transmisión (compleja, varias organizaciones) y feedback (unidireccional, indirecto).</div></div>
+<div class="flip" style="--c:#be123c"><div class="q">Los 6 usos de los medios en la vida diaria</div><div class="a">Placer, sociabilidad, compañía, emociones, información e interpretación.</div></div>
+<div class="flip" style="--c:#be123c"><div class="q">¿Qué es la interacción parasocial?</div><div class="a">Conexión psicológica con famosos conocidos a través de los medios.</div></div>
+<div class="flip" style="--c:#be123c"><div class="q">¿De qué 3 formas presentan los medios ideas de la cultura?</div><div class="a">Códigos de conducta aceptables · qué y a quién tener en cuenta · entendernos a nosotros y nuestra (des)conexión.</div></div>
+<div class="flip" style="--c:#be123c"><div class="q">Seis grados de separación: ¿quién y cuándo?</div><div class="a">Stanley Milgram, 1967, experimento de postales ("mundo pequeño"). Juego de Kevin Bacon en 1994.</div></div>
+<div class="flip" style="--c:#be123c"><div class="q">Los 6 principios de la alfabetización mediática</div><div class="a">Construidos · entorno comercial · entorno político · géneros primarios (información, entretenimiento, educación, publicidad) · receptores activos · representaciones que dan forma a la realidad.</div></div>
+<div class="flip" style="--c:#be123c"><div class="q">Determinismo tecnológico vs. ecología de los medios</div><div class="a">Determinismo: causa unidireccional y simple. Ecología: interdependencia, multidireccional, compleja.</div></div>
+<div class="flip" style="--c:#be123c"><div class="q">Innis: medios pesados vs. livianos</div><div class="a">Pesados → civilizaciones duraderas y pequeñas (Egipto). Livianos → breves y extensas (Roma, Inca).</div></div>
+<div class="flip" style="--c:#be123c"><div class="q">Los 3 principios de McLuhan</div><div class="a">Medios = extensiones del ser humano · pesa más el medio que el contenido · el contenido de un medio es otro medio anterior.</div></div>
+<div class="flip" style="--c:#be123c"><div class="q">Tétrada de McLuhan</div><div class="a">Extensión, obsolescencia, recuperación, reversión.</div></div>
+<div class="flip" style="--c:#be123c"><div class="q">Cuatro dimensiones de los medios</div><div class="a">Tecnológica, institucional, económica y cultural.</div></div>
+<div class="flip" style="--c:#be123c"><div class="q">Gutenberg: fecha y efecto según McLuhan</div><div class="a">1450-56, Biblia con tipos móviles. Lectura individual, pensamiento lineal y racional; "Era Gutenberg".</div></div>
+<div class="flip" style="--c:#be123c"><div class="q">¿Por qué surge el telégrafo óptico de Chappe en 1790?</div><div class="a">La Revolución Francesa creó el Estado Nación, que necesitaba comunicación rápida para su unidad.</div></div>
+<div class="flip" style="--c:#be123c"><div class="q">Del arte al uso familiar: ¿quién y qué marca?</div><div class="a">George Eastman, Kodak, 1888: primera cámara de serie; fotografía de masas.</div></div>
+<div class="flip" style="--c:#be123c"><div class="q">¿Por qué nace la pirámide invertida?</div><div class="a">Limitaciones del telégrafo en la Guerra de Secesión: lo más importante primero.</div></div>
+<div class="flip" style="--c:#be123c"><div class="q">Penny press</div><div class="a">The New York Sun, 1833, Benjamin Day; prensa barata para obreros alfabetizados, sensacionalista.</div></div>
+<div class="flip" style="--c:#be123c"><div class="q">Cinetoscopio vs. cinematógrafo</div><div class="a">Edison 1891 (visor individual) vs. Lumière 1895 (proyección colectiva).</div></div>
+<div class="flip" style="--c:#be123c"><div class="q">Radio: transistor</div><div class="a">Radio portátil → escucha individual (adiós a la audición familiar) y programación segmentada.</div></div>
+<div class="flip" style="--c:#be123c"><div class="q">Paleotelevisión vs. neotelevisión</div><div class="a">Paleo (1950-80): lineal, centralizada, familiar, formal, pasiva. Neo (1980-hoy): a demanda, descentralizada, segmentada, entretenimiento, interactiva.</div></div>
+<div class="flip" style="--c:#be123c"><div class="q">Postman: Orwell o Huxley</div><div class="a">Huxley (<i>Un mundo feliz</i>): control por el placer y la trivialidad, no por el dolor.</div></div>
+<div class="flip" style="--c:#be123c"><div class="q">Cambio económico s. XIX→XX</div><div class="a">De capitalismo de producción a capitalismo de consumo: ocio, urbes, economía financiera.</div></div>
+<div class="flip" style="--c:#be123c"><div class="q">Rasgos de la masa</div><div class="a">Numerosa y dispersa, desestructurada, sin identidad propia, unida por la emoción, temporal, heterogénea en origen y homogénea en conducta.</div></div>
+<div class="flip" style="--c:#be123c"><div class="q">Las 3 cuestiones de la primera edad de los medios</div><div class="a">Poder, integración/desintegración social, ilustración pública.</div></div>
+<div class="flip" style="--c:#be123c"><div class="q">¿Qué es un pánico moral?</div><div class="a">Reacción de rechazo a un fenómeno o colectivo percibido como amenaza a los valores; se culpa a los medios (crimen, sexo, violencia).</div></div>
+<div class="flip" style="--c:#be123c"><div class="q">Cultura popular vs. cultura de masas vs. folklore</div><div class="a">Popular: qué contenidos gustan. Masas: proceso industrial de producción y consumo. Folklore: tradición local, oral, preindustrial.</div></div>
+<div class="flip" style="--c:#be123c"><div class="q">Tres visiones de la cultura de masas</div><div class="a">Negativa elitista (Ortega y Gasset, Eliot) · negativa marxista/industria cultural · positiva liberal (democratizadora).</div></div>
+<div class="flip" style="--c:#be123c"><div class="q">Apocalípticos vs. integrados</div><div class="a">Apocalípticos: amenaza y manipulación. Integrados: democratización y progreso. Eco: ni uno ni otro, caso por caso.</div></div>
+<div class="flip" style="--c:#be123c"><div class="q">¿Qué demuestra Eco con Superman?</div><div class="a">Un cómic inocente transmite ideología conservadora: repetición, sin cambio estructural, protege la propiedad privada.</div></div>
+<div class="flip" style="--c:#be123c"><div class="q">5 ideas clave de los productos de masas</div><div class="a">Gran público · producción industrial y fórmulas · prestigio cuestionado · finalidad comercial · estandarización.</div></div>
+</div>
+</section>
+
+</main>
+<footer style="text-align:center;padding:20px;color:#777;font-size:.8rem">Resumen elaborado a partir del PDF "TEMA 1 – LA SOCIEDAD DE LOS MEDIOS DE MASAS" · Material original © Pérez Díaz, Aguado Terrón y AA.VV.</footer>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+// tarjetas
+document.addEventListener('click',e=>{const f=e.target.closest('.flip');if(f)f.classList.toggle('on')});
+let all=false;$('#tg').onclick=()=>{all=!all;$$('.flip').forEach(f=>f.classList.toggle('on',all))};
+// progreso
+const cks=$$('input[data-k]');
+function prog(){const n=cks.filter(c=>c.checked).length;$('#bar').style.width=(100*n/cks.length)+'%'}
+cks.forEach(c=>{try{c.checked=localStorage.getItem('t1-'+c.dataset.k)==='1'}catch(e){}c.onchange=()=>{try{localStorage.setItem('t1-'+c.dataset.k,c.checked?'1':'0')}catch(e){}prog()}});prog();
+// búsqueda
+$('#q').oninput=e=>{const v=e.target.value.trim().toLowerCase();
+ $$('section').forEach(s=>{let any=!v;s.querySelectorAll('.box,.note,.sq,.flip,.tblw,.tl li,.quote').forEach(x=>{const m=!v||x.textContent.toLowerCase().includes(v);x.classList.toggle('hide',!m);if(m)any=true});
+ s.classList.toggle('hide',!any)})};
+</script>
+</body>
+</html>
