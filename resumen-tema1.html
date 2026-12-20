@@ -5,68 +5,71 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Tema 1 · La sociedad de los medios de masas · Resumen visual</title>
 <style>
-:root{--ink:#222;--bg:#f4f1ea}
+:root{--ink:#3b3a4a;--bg:#fdf7f2}
 *{box-sizing:border-box}
-body{margin:0;font-family:"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.45}
-header.top{background:#1f2937;color:#fff;padding:22px 20px 14px;text-align:center}
-header.top h1{margin:0;font-size:1.8rem}
-header.top p{margin:4px 0 0;opacity:.8;font-size:.9rem}
-nav{position:sticky;top:0;z-index:20;background:#111827;padding:8px 10px;display:flex;gap:6px;flex-wrap:wrap;align-items:center;box-shadow:0 2px 8px #0005}
-nav a{color:#fff;text-decoration:none;font-size:.78rem;padding:4px 9px;border-radius:14px;background:var(--c,#374151);white-space:nowrap}
-nav a:hover{filter:brightness(1.2)}
-nav input{margin-left:auto;padding:5px 10px;border-radius:14px;border:0;min-width:160px}
-nav button{border:0;border-radius:14px;padding:5px 10px;cursor:pointer;background:#fde68a}
-#prog{height:6px;background:#374151}
-#bar{height:100%;width:0;background:#34d399;transition:width .3s}
+body{margin:0;font-family:"Nunito","Quicksand","Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);background-image:radial-gradient(#f3e3d8 1.2px,transparent 1.2px);background-size:22px 22px;color:var(--ink);line-height:1.5}
+header.top{background:linear-gradient(120deg,#cfe0ff,#e9d8ff 50%,#ffd9e6);color:#3b3a5a;padding:30px 20px 22px;text-align:center;border-radius:0 0 34px 34px;box-shadow:0 6px 18px #b9a9d733}
+header.top h1{margin:0;font-size:2rem;letter-spacing:.3px}
+header.top p{margin:6px auto 0;max-width:900px;opacity:.75;font-size:.9rem}
+nav{position:sticky;top:8px;z-index:20;margin:12px auto 0;max-width:1180px;background:#fffc;backdrop-filter:blur(6px);padding:8px 12px;display:flex;gap:6px;flex-wrap:wrap;align-items:center;border-radius:22px;box-shadow:0 4px 16px #a99bc233}
+nav a{color:#3b3a5a;text-decoration:none;font-size:.78rem;padding:4px 11px;border-radius:14px;background:color-mix(in srgb,var(--c,#c8cfe0) 45%,white);white-space:nowrap;transition:.15s}
+nav a:hover{transform:translateY(-2px);box-shadow:0 3px 8px #0002}
+nav input{margin-left:auto;padding:5px 12px;border-radius:14px;border:1px solid #e3d9ee;min-width:160px;background:#fff}
+nav button{border:0;border-radius:14px;padding:5px 12px;cursor:pointer;background:#ffe9b8;color:#5a4a20}
+#prog{height:6px;background:#efe6f5;max-width:1180px;margin:8px auto 0;border-radius:6px;overflow:hidden}
+#bar{height:100%;width:0;background:linear-gradient(90deg,#9be3c4,#9bc4f5);transition:width .3s}
 main{max-width:1200px;margin:0 auto;padding:14px}
-section{margin:26px 0;padding:16px;border-radius:16px;background:#fff8;border-left:10px solid var(--c)}
-section>h2{margin:0 0 4px;color:var(--c);font-size:1.5rem;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
-section>h2 label{font-size:.75rem;color:#444;font-weight:400;margin-left:auto;cursor:pointer;background:#fff;padding:3px 9px;border-radius:12px;border:1px solid #ccc}
-section>.src{font-size:.75rem;color:#777;margin:0 0 10px}
-h3{margin:18px 0 8px;color:var(--c);border-bottom:2px dashed var(--c);padding-bottom:2px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;align-items:start}
+section{margin:26px 0;padding:20px;border-radius:26px;background:#ffffffb8;border-left:12px solid var(--c);box-shadow:0 6px 22px #b9a9d726}
+section>h2{margin:0 0 4px;color:color-mix(in srgb,var(--c) 45%,#3b3a5a);font-size:1.55rem;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+section>h2 label{font-size:.75rem;color:#6b6a7a;font-weight:400;margin-left:auto;cursor:pointer;background:#fff;padding:3px 10px;border-radius:12px;border:1px solid #e6dff0}
+section>.src{font-size:.75rem;color:#9a98a8;margin:0 0 10px}
+h3{margin:20px 0 10px;color:color-mix(in srgb,var(--c) 45%,#3b3a5a);border-bottom:2px dashed color-mix(in srgb,var(--c) 70%,white);padding-bottom:3px}
+h4{color:color-mix(in srgb,var(--c,#8a8fb0) 45%,#3b3a5a)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;align-items:start}
 .grid.s{grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}
 .grid.w{grid-template-columns:repeat(auto-fit,minmax(380px,1fr))}
-.box{background:#fff;border:3px solid var(--c);border-radius:10px;padding:10px 12px}
-.box h4{margin:0 0 6px;background:var(--c);color:#fff;padding:3px 8px;border-radius:6px;font-size:.95rem}
+.box{background:#fff;border:2px solid color-mix(in srgb,var(--c) 75%,white);border-radius:18px;padding:12px 14px;box-shadow:0 4px 12px color-mix(in srgb,var(--c) 22%,transparent);transition:.15s}
+.box:hover,.sq:hover{transform:translateY(-3px)}
+.box h4{margin:-12px -14px 8px;background:color-mix(in srgb,var(--c) 38%,white);color:#3b3a5a;padding:6px 14px;border-radius:16px 16px 0 0;font-size:.95rem}
 .box ul{margin:4px 0 4px 16px;padding:0}
-.box.fill{background:var(--c);color:#fff}
-.box.fill h4{background:#0003}
-.sq{aspect-ratio:1/1;min-height:150px;background:var(--c);color:#fff;border-radius:6px;padding:10px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;font-size:.85rem;box-shadow:3px 3px 0 #0003}
+.box.fill{background:color-mix(in srgb,var(--c) 26%,white);color:#3b3a4a}
+.box.fill h4{background:color-mix(in srgb,var(--c) 50%,white)}
+.sq{aspect-ratio:1/1;min-height:150px;background:color-mix(in srgb,var(--c) 40%,white);color:#3b3a4a;border-radius:22px;padding:12px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;font-size:.85rem;box-shadow:0 5px 12px color-mix(in srgb,var(--c) 30%,transparent);transition:.15s}
 .sq .e{font-size:2.4rem;line-height:1.1}
-.sq b{font-size:.98rem}
-.sq.w{background:#fff;color:var(--ink);border:3px solid var(--c)}
-.note{background:#fff176;padding:12px 12px 14px;box-shadow:4px 6px 10px #0004;transform:rotate(-1.2deg);font-family:"Segoe Print","Comic Sans MS","Bradley Hand",cursive;font-size:.88rem;border-top:14px solid #0001}
+.sq b{font-size:.98rem;color:#2f2e40}
+.sq.w{background:#fff;color:var(--ink);border:2px solid color-mix(in srgb,var(--c) 75%,white)}
+.note{background:#fff3a8;padding:12px 14px 14px;box-shadow:3px 6px 12px #8a7a4a2e;transform:rotate(-1.2deg);font-family:"Segoe Print","Comic Sans MS","Bradley Hand",cursive;font-size:.88rem;border-top:14px solid #ffffff66;border-radius:4px 4px 14px 4px;color:#4a4636}
 .note:nth-child(even){transform:rotate(1.3deg)}
-.note.pk{background:#ffc1d4}.note.gn{background:#b9f6ca}.note.bl{background:#b3e5fc}.note.or{background:#ffd8a8}
+.note.pk{background:#ffd3e2}.note.gn{background:#cdf5dc}.note.bl{background:#cfe9fb}.note.or{background:#ffe0c2}
 .note>b:first-child{display:block;margin-bottom:3px}
-.flip{background:#fff;border:3px dashed var(--c);border-radius:10px;padding:10px 12px;cursor:pointer;min-height:90px}
+.flip{background:#fff;border:2px dashed color-mix(in srgb,var(--c) 80%,white);border-radius:18px;padding:12px 14px;cursor:pointer;min-height:90px;transition:.15s}
+.flip:hover{background:color-mix(in srgb,var(--c) 10%,white)}
 .flip .q{font-weight:700}
-.flip .a{display:none;margin-top:6px;padding-top:6px;border-top:1px solid #ccc}
+.flip .a{display:none;margin-top:6px;padding-top:6px;border-top:1px solid #eadff0}
 .flip.on .a{display:block}
-.flip:not(.on):after{content:"👆 toca para ver";display:block;font-size:.7rem;color:#888;margin-top:6px}
-.tblw{overflow-x:auto;background:#fff;border-radius:8px;border:2px solid var(--c)}
+.flip:not(.on):after{content:"👆 toca para ver";display:block;font-size:.7rem;color:#a5a3b5;margin-top:6px}
+.tblw{overflow-x:auto;background:#fff;border-radius:16px;border:2px solid color-mix(in srgb,var(--c) 75%,white)}
 table{border-collapse:collapse;width:100%;font-size:.85rem}
-th{background:var(--c);color:#fff;padding:6px 8px;text-align:left}
-td{padding:6px 8px;border-top:1px solid #ddd;vertical-align:top}
-td:first-child{font-weight:700;background:#0000000a}
-.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:8px 0}
-.flow span.st{background:var(--c);color:#fff;border-radius:6px;padding:6px 10px;font-weight:600;font-size:.85rem}
-.flow span.ar{font-size:1.3rem;color:var(--c)}
-.chip{display:inline-block;background:var(--c);color:#fff;border-radius:12px;padding:1px 9px;font-size:.78rem;margin:2px}
+th{background:color-mix(in srgb,var(--c) 42%,white);color:#3b3a5a;padding:8px 10px;text-align:left}
+td{padding:7px 10px;border-top:1px solid #eee8f3;vertical-align:top}
+td:first-child{font-weight:700;background:color-mix(in srgb,var(--c) 10%,white)}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0}
+.flow span.st{background:color-mix(in srgb,var(--c) 42%,white);color:#3b3a5a;border-radius:12px;padding:6px 12px;font-weight:600;font-size:.85rem}
+.flow span.ar{font-size:1.3rem;color:color-mix(in srgb,var(--c) 70%,#3b3a5a)}
+.chip{display:inline-block;background:color-mix(in srgb,var(--c) 45%,white);color:#3b3a5a;border-radius:12px;padding:2px 10px;font-size:.78rem;margin:2px}
 .big{font-size:1.05rem}
-.quote{border-left:5px solid var(--c);background:#fff;padding:8px 12px;font-style:italic;margin:8px 0}
+.quote{border-left:6px solid var(--c);background:color-mix(in srgb,var(--c) 12%,white);padding:10px 14px;font-style:italic;margin:10px 0;border-radius:0 14px 14px 0}
 .tl{list-style:none;margin:0;padding:6px 0 14px;display:flex;gap:10px;overflow-x:auto}
-.tl li{flex:0 0 150px;background:#fff;border-top:6px solid var(--c);border-radius:6px;padding:6px 8px;font-size:.78rem;box-shadow:2px 2px 6px #0002}
-.tl li b{display:block;color:var(--c);font-size:1rem}
-.tetrad{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tl li{flex:0 0 150px;background:#fff;border-top:6px solid var(--c);border-radius:12px;padding:6px 10px;font-size:.78rem;box-shadow:0 3px 8px #b9a9d733}
+.tl li b{display:block;color:color-mix(in srgb,var(--c) 45%,#3b3a5a);font-size:1rem}
+.tetrad{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .tetrad .box{min-height:130px}
-details{background:#fff;border:2px solid var(--c);border-radius:8px;padding:6px 10px;margin:8px 0}
+details{background:#fff;border:2px solid var(--c);border-radius:12px;padding:6px 10px;margin:8px 0}
 summary{cursor:pointer;font-weight:700;color:var(--c)}
 .hide{display:none!important}
 .legend{display:flex;gap:10px;flex-wrap:wrap;font-size:.8rem;margin:6px 0}
 @media(max-width:600px){.grid.w{grid-template-columns:1fr}.tetrad{grid-template-columns:1fr}}
-@media print{nav,#prog{display:none}.flip .a{display:block}.flip:not(.on):after{display:none}section>h2 label{display:none}body{background:#fff;font-size:12px}section{break-inside:auto}.box,.note,.sq,.flip,tr,.quote,.tl li{break-inside:avoid}h3,h4{break-after:avoid}.tl{flex-wrap:wrap;overflow:visible}.tl li{flex:0 0 140px}.note{transform:none}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+@media print{nav,#prog{display:none}.flip .a{display:block}.flip:not(.on):after{display:none}section>h2 label{display:none}body{background:#fff;font-size:12px}header.top{border-radius:0}section{break-inside:auto;box-shadow:none}.box,.note,.sq,.flip,tr,.quote,.tl li{break-inside:avoid;box-shadow:none}h3,h4{break-after:avoid}.tl{flex-wrap:wrap;overflow:visible}.tl li{flex:0 0 140px}.note{transform:none}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 .e:empty{display:none}
 </style>
 </head>
@@ -77,42 +80,42 @@ summary{cursor:pointer;font-weight:700;color:var(--c)}
 </header>
 <div id="prog"><div id="bar"></div></div>
 <nav id="nav">
-<a href="#mapa" style="--c:#374151">🗺️ Mapa</a>
-<a href="#s11" style="--c:#1d4ed8">1.1 Tecnología</a>
-<a href="#s12" style="--c:#1d4ed8">1.2 Leyes McLuhan</a>
-<a href="#s13" style="--c:#1d4ed8">1.3 Tecnologías</a>
-<a href="#s14" style="--c:#1d4ed8">1.4 Auge masas</a>
-<a href="#tiempo" style="--c:#0f766e">⏳ Línea tiempo</a>
-<a href="#s21" style="--c:#c2410c">2.1 Bases s.XIX-XX</a>
-<a href="#s22" style="--c:#c2410c">2.2 Perspectivas</a>
-<a href="#s31" style="--c:#7e22ce">3.1 Folklore→masa</a>
-<a href="#s32" style="--c:#7e22ce">3.2 Apoc. e integr.</a>
-<a href="#repaso" style="--c:#be123c">🧠 Repaso</a>
+<a href="#mapa" style="--c:#a8b0c0">🗺️ Mapa</a>
+<a href="#s11" style="--c:#6c8ee8">1.1 Tecnología</a>
+<a href="#s12" style="--c:#6c8ee8">1.2 Leyes McLuhan</a>
+<a href="#s13" style="--c:#6c8ee8">1.3 Tecnologías</a>
+<a href="#s14" style="--c:#6c8ee8">1.4 Auge masas</a>
+<a href="#tiempo" style="--c:#6cbfb4">⏳ Línea tiempo</a>
+<a href="#s21" style="--c:#f0a070">2.1 Bases s.XIX-XX</a>
+<a href="#s22" style="--c:#f0a070">2.2 Perspectivas</a>
+<a href="#s31" style="--c:#b48ae0">3.1 Folklore→masa</a>
+<a href="#s32" style="--c:#b48ae0">3.2 Apoc. e integr.</a>
+<a href="#repaso" style="--c:#f09ab4">🧠 Repaso</a>
 <input id="q" type="search" placeholder="🔍 Buscar (ej. McLuhan)">
 <button id="tg">👁️ Mostrar/ocultar respuestas</button>
 </nav>
 <main>
 
 <!-- ============ MAPA ============ -->
-<section id="mapa" style="--c:#374151">
+<section id="mapa" style="--c:#a8b0c0">
 <h2>🗺️ Mapa general del tema</h2>
 <p class="src">Diapositivas 1-3. Haz clic en cualquier cuadrado para saltar a esa parte. El tema tiene 3 bloques.</p>
-<div class="legend"><span class="chip" style="--c:#1d4ed8">Bloque 1 · azul</span><span class="chip" style="--c:#c2410c">Bloque 2 · naranja</span><span class="chip" style="--c:#7e22ce">Bloque 3 · morado</span><span class="chip" style="--c:#555">Cuadrado = idea clave</span><span class="chip" style="--c:#555">Rectángulo = explicación</span><span class="chip" style="--c:#555">Posit = ejemplo / truco</span></div>
+<div class="legend"><span class="chip" style="--c:#6c8ee8">Bloque 1 · azul</span><span class="chip" style="--c:#f0a070">Bloque 2 · naranja</span><span class="chip" style="--c:#b48ae0">Bloque 3 · morado</span><span class="chip" style="--c:#b5b5c5">Cuadrado = idea clave</span><span class="chip" style="--c:#b5b5c5">Rectángulo = explicación</span><span class="chip" style="--c:#b5b5c5">Posit = ejemplo / truco</span></div>
 <div class="grid s">
-<a class="sq" href="#s11" style="--c:#1d4ed8;text-decoration:none"><span class="e">⚙️</span><b>1.1</b>Tecnología, sociedad y medios</a>
-<a class="sq" href="#s12" style="--c:#1d4ed8;text-decoration:none"><span class="e">🔱</span><b>1.2</b>Las leyes de los medios (tétrada)</a>
-<a class="sq" href="#s13" style="--c:#1d4ed8;text-decoration:none"><span class="e">📡</span><b>1.3</b>Tecnologías para la comunicación</a>
-<a class="sq" href="#s14" style="--c:#1d4ed8;text-decoration:none"><span class="e">📰</span><b>1.4</b>El auge de los medios de masas</a>
-<a class="sq" href="#s21" style="--c:#c2410c;text-decoration:none"><span class="e">🏭</span><b>2.1</b>Bases: cambio s.XIX→XX</a>
-<a class="sq" href="#s22" style="--c:#c2410c;text-decoration:none"><span class="e">👥</span><b>2.2</b>Primeras perspectivas medios-sociedad</a>
-<a class="sq" href="#s31" style="--c:#7e22ce;text-decoration:none"><span class="e">🎭</span><b>3.1</b>Del folklore a la cultura masiva</a>
-<a class="sq" href="#s32" style="--c:#7e22ce;text-decoration:none"><span class="e">🦸</span><b>3.2</b>Apocalípticos e integrados</a>
+<a class="sq" href="#s11" style="--c:#6c8ee8;text-decoration:none"><span class="e">⚙️</span><b>1.1</b>Tecnología, sociedad y medios</a>
+<a class="sq" href="#s12" style="--c:#6c8ee8;text-decoration:none"><span class="e">🔱</span><b>1.2</b>Las leyes de los medios (tétrada)</a>
+<a class="sq" href="#s13" style="--c:#6c8ee8;text-decoration:none"><span class="e">📡</span><b>1.3</b>Tecnologías para la comunicación</a>
+<a class="sq" href="#s14" style="--c:#6c8ee8;text-decoration:none"><span class="e">📰</span><b>1.4</b>El auge de los medios de masas</a>
+<a class="sq" href="#s21" style="--c:#f0a070;text-decoration:none"><span class="e">🏭</span><b>2.1</b>Bases: cambio s.XIX→XX</a>
+<a class="sq" href="#s22" style="--c:#f0a070;text-decoration:none"><span class="e">👥</span><b>2.2</b>Primeras perspectivas medios-sociedad</a>
+<a class="sq" href="#s31" style="--c:#b48ae0;text-decoration:none"><span class="e">🎭</span><b>3.1</b>Del folklore a la cultura masiva</a>
+<a class="sq" href="#s32" style="--c:#b48ae0;text-decoration:none"><span class="e">🦸</span><b>3.2</b>Apocalípticos e integrados</a>
 </div>
 <div class="note" style="max-width:520px;margin-top:16px"><b>📝 Nota sobre este resumen</b>Índice oficial (diap. 2): 1) Evolución y auge de los medios de masas · 2) La sociedad de los medios de masas · 3) La cultura de masas. Algunas diapositivas son solo imágenes (59, 77, 119, 134, 206) y no tienen texto extraíble; lo marco donde importa. Lo que está marcado con 💡 es un añadido mío, no del temario.</div>
 </section>
 
 <!-- ============ 1.1 ============ -->
-<section id="s11" style="--c:#1d4ed8">
+<section id="s11" style="--c:#6c8ee8">
 <h2>⚙️ 1.1 Tecnología, sociedad y medios <label><input type="checkbox" data-k="s11"> ✔ Lo domino</label></h2>
 <p class="src">Diapositivas 4-65</p>
 
@@ -120,19 +123,19 @@ summary{cursor:pointer;font-weight:700;color:var(--c)}
 <div class="grid">
 <div class="box"><h4>Medios ↔ economía y política</h4><ul><li>Están siempre relacionados con estructuras <b>económicas y políticas</b>.</li><li>Todo medio tiene un <b>coste</b> y un valor económico; se compite por su <b>control y acceso</b>.</li><li>Sujetos a <b>regulación</b> legal, política y económica.</li><li>Se ven como <b>instrumentos de poder</b> por su capacidad de influir.</li></ul></div>
 <div class="box"><h4>3 elementos comunes de la historia de los medios</h4>
-<div class="grid s" style="grid-template-columns:repeat(3,1fr)"><div class="sq" style="--c:#1d4ed8;min-height:110px"><span class="e">🎯</span>Necesidades, propósitos o usos comunicativos</div><div class="sq" style="--c:#2563eb;min-height:110px"><span class="e">📡</span>Tecnologías para comunicar públicamente a muchos a distancia</div><div class="sq" style="--c:#3b82f6;min-height:110px"><span class="e">⚖️</span>Formas de regulación y control</div></div></div>
+<div class="grid s" style="grid-template-columns:repeat(3,1fr)"><div class="sq" style="--c:#6c8ee8;min-height:110px"><span class="e">🎯</span>Necesidades, propósitos o usos comunicativos</div><div class="sq" style="--c:#7b9cf0;min-height:110px"><span class="e">📡</span>Tecnologías para comunicar públicamente a muchos a distancia</div><div class="sq" style="--c:#8fb0f7;min-height:110px"><span class="e">⚖️</span>Formas de regulación y control</div></div></div>
 </div>
 
 <h3>💬 Tipos de comunicación y proceso (diap. 7-8)</h3>
 <div class="grid s">
-<div class="sq w" style="--c:#1d4ed8"><span class="e">🧍</span>Intrapersonal</div>
-<div class="sq w" style="--c:#1d4ed8"><span class="e">🗣️</span>Interpersonal</div>
-<div class="sq w" style="--c:#1d4ed8"><span class="e">📱</span>Interpersonal mediada</div>
-<div class="sq w" style="--c:#1d4ed8"><span class="e">👥</span>Grupal</div>
-<div class="sq w" style="--c:#1d4ed8"><span class="e">🏢</span>Organizacional / institucional</div>
+<div class="sq w" style="--c:#6c8ee8"><span class="e">🧍</span>Intrapersonal</div>
+<div class="sq w" style="--c:#6c8ee8"><span class="e">🗣️</span>Interpersonal</div>
+<div class="sq w" style="--c:#6c8ee8"><span class="e">📱</span>Interpersonal mediada</div>
+<div class="sq w" style="--c:#6c8ee8"><span class="e">👥</span>Grupal</div>
+<div class="sq w" style="--c:#6c8ee8"><span class="e">🏢</span>Organizacional / institucional</div>
 </div>
 <p><b>Proceso de la comunicación (7 pasos + ruido):</b></p>
-<div class="flow"><span class="st">1 Emisor</span><span class="ar">→</span><span class="st">2 Codificación</span><span class="ar">→</span><span class="st">3 Mensaje</span><span class="ar">→</span><span class="st">4 Canal</span><span class="ar">→</span><span class="st">5 Decodificación</span><span class="ar">→</span><span class="st">6 Receptor</span><span class="ar">→</span><span class="st">7 Feedback</span><span class="st" style="background:#b91c1c">⚡ Ruido (afecta a todo)</span></div>
+<div class="flow"><span class="st">1 Emisor</span><span class="ar">→</span><span class="st">2 Codificación</span><span class="ar">→</span><span class="st">3 Mensaje</span><span class="ar">→</span><span class="st">4 Canal</span><span class="ar">→</span><span class="st">5 Decodificación</span><span class="ar">→</span><span class="st">6 Receptor</span><span class="ar">→</span><span class="st">7 Feedback</span><span class="st" style="background:#ee8a8a">⚡ Ruido (afecta a todo)</span></div>
 
 <h3>📢 La comunicación de masas definida (diap. 9-16)</h3>
 <div class="grid">
@@ -142,9 +145,9 @@ summary{cursor:pointer;font-weight:700;color:var(--c)}
 </div>
 <p><b>3 diferencias importantes:</b> fuente · transmisión · feedback</p>
 <div class="grid">
-<div class="sq" style="--c:#1d4ed8"><span class="e">🏢</span><b>Fuente</b>No una persona: una <b>organización o empresa</b> compleja asume la responsabilidad.</div>
-<div class="sq" style="--c:#2563eb"><span class="e">📻</span><b>Transmisión</b>Demasiado compleja para una persona: varias <b>organizaciones grandes</b> (antenas de TV/radio, impresión y distribución).</div>
-<div class="sq" style="--c:#3b82f6"><span class="e">↩️</span><b>Feedback</b>Muy <b>unidireccional</b>; llega a un intermediario, no al emisor. Se clasifica en: síncrono/asíncrono y si llega al emisor inicial u otro intermediario.</div>
+<div class="sq" style="--c:#6c8ee8"><span class="e">🏢</span><b>Fuente</b>No una persona: una <b>organización o empresa</b> compleja asume la responsabilidad.</div>
+<div class="sq" style="--c:#7b9cf0"><span class="e">📻</span><b>Transmisión</b>Demasiado compleja para una persona: varias <b>organizaciones grandes</b> (antenas de TV/radio, impresión y distribución).</div>
+<div class="sq" style="--c:#8fb0f7"><span class="e">↩️</span><b>Feedback</b>Muy <b>unidireccional</b>; llega a un intermediario, no al emisor. Se clasifica en: síncrono/asíncrono y si llega al emisor inicial u otro intermediario.</div>
 </div>
 <div class="grid" style="margin-top:12px">
 <div class="note"><b>Feedback en otras formas</b>Va directo a quien creó el mensaje: inmediato (aplausos tras una conferencia) o diferido (un e-mail).</div>
@@ -165,12 +168,12 @@ summary{cursor:pointer;font-weight:700;color:var(--c)}
 <h3>🛋️ La comunicación masiva en la vida diaria: 6 usos (diap. 17-26)</h3>
 <p>Los medios satisfacen deseos privados y a la vez nos llevan a <b>compartir</b> materiales mediáticos (posible por su naturaleza industrial y sus tecnologías de producción y distribución).</p>
 <div class="grid s">
-<div class="sq" style="--c:#f59e0b"><span class="e">😄</span><b>Placer</b>Necesidad básica que alivia tensiones: serie, crucigrama, anuncio. Se usa en conversaciones cotidianas.</div>
-<div class="sq" style="--c:#10b981"><span class="e">🍻</span><b>Sociabilidad</b>Experimentar juntos el contenido (ej. partido de la Champions).</div>
-<div class="sq" style="--c:#8b5cf6"><span class="e">🧓</span><b>Compañía</b>Paciente en hospital o mayor en casa. <b>Interacción parasocial</b>.</div>
-<div class="sq" style="--c:#ec4899"><span class="e">💞</span><b>Emociones</b>Unión con celebridades; en extremo, obsesión o acoso.</div>
-<div class="sq" style="--c:#0ea5e9"><span class="e">🔎</span><b>Información</b>Vigilar el entorno: tiempo, cartelera, anuncios clasificados.</div>
-<div class="sq" style="--c:#ef4444"><span class="e">🧩</span><b>Interpretación</b>Buscar el porqué: editoriales, tertulias, respuestas.</div>
+<div class="sq" style="--c:#f6c978"><span class="e">😄</span><b>Placer</b>Necesidad básica que alivia tensiones: serie, crucigrama, anuncio. Se usa en conversaciones cotidianas.</div>
+<div class="sq" style="--c:#7fd6b4"><span class="e">🍻</span><b>Sociabilidad</b>Experimentar juntos el contenido (ej. partido de la Champions).</div>
+<div class="sq" style="--c:#b6a0f2"><span class="e">🧓</span><b>Compañía</b>Paciente en hospital o mayor en casa. <b>Interacción parasocial</b>.</div>
+<div class="sq" style="--c:#f4a0c8"><span class="e">💞</span><b>Emociones</b>Unión con celebridades; en extremo, obsesión o acoso.</div>
+<div class="sq" style="--c:#82c8f0"><span class="e">🔎</span><b>Información</b>Vigilar el entorno: tiempo, cartelera, anuncios clasificados.</div>
+<div class="sq" style="--c:#f4a0a0"><span class="e">🧩</span><b>Interpretación</b>Buscar el porqué: editoriales, tertulias, respuestas.</div>
 </div>
 <div class="grid" style="margin-top:12px">
 <div class="note pk"><b>Interacción parasocial</b>Conexión psicológica que algunos usuarios establecen con famosos que conocen a través de los medios.</div>
@@ -205,10 +208,10 @@ summary{cursor:pointer;font-weight:700;color:var(--c)}
 
 <h3>⚠️ Críticas a los medios masivos (diap. 42-47)</h3>
 <div class="grid s">
-<div class="sq" style="--c:#b91c1c"><span class="e">🎭</span><b>Estereotipos</b>Representaciones predecibles que reflejan y a veces crean prejuicios.</div>
-<div class="sq" style="--c:#b91c1c"><span class="e">🏛️</span><b>Ideologías políticas</b>Creencias sobre quién debería tener mayor poder y por qué.</div>
-<div class="sq" style="--c:#b91c1c"><span class="e">📉</span><b>Calidad cultural</b>Van en detrimento de la calidad de nuestra cultura.</div>
-<div class="sq" style="--c:#b91c1c"><span class="e">🎛️</span><b>Manipulación</b>Política y económica de las audiencias.</div>
+<div class="sq" style="--c:#ee8a8a"><span class="e">🎭</span><b>Estereotipos</b>Representaciones predecibles que reflejan y a veces crean prejuicios.</div>
+<div class="sq" style="--c:#ee8a8a"><span class="e">🏛️</span><b>Ideologías políticas</b>Creencias sobre quién debería tener mayor poder y por qué.</div>
+<div class="sq" style="--c:#ee8a8a"><span class="e">📉</span><b>Calidad cultural</b>Van en detrimento de la calidad de nuestra cultura.</div>
+<div class="sq" style="--c:#ee8a8a"><span class="e">🎛️</span><b>Manipulación</b>Política y económica de las audiencias.</div>
 </div>
 <div class="grid" style="margin-top:12px">
 <div class="box"><h4>Poder sobre nuestras vidas</h4>Parecen reflejo de partes de la sociedad que no conocemos de primera mano. Mucha gente acepta lo que dicen sobre lo que cuenta en su mundo y por qué, y cree que sus códigos describen a mucha gente aunque no sus propias normas. Aceptan sus imágenes como punto de partida para entender su lugar y su (des)conexión.</div>
@@ -219,12 +222,12 @@ summary{cursor:pointer;font-weight:700;color:var(--c)}
 <div class="quote">Capacidad de <b>acceder, analizar, evaluar y comunicar</b> mensajes en una variedad de formas. (Más amplia que la alfabetización, que es comprender y usar símbolos escritos o impresos.) Es uno de los antídotos esenciales contra la <b>desinformación</b>: muchos propagan bulos por no tener cautelas básicas al consumir información.</div>
 <p><b>6 principios fundamentales</b></p>
 <div class="grid s">
-<div class="sq" style="--c:#0369a1"><span class="e">🏗️</span><b>1 · Construidos</b>Son una reconstrucción, creación humana, un relato; no realidad pura.</div>
-<div class="sq" style="--c:#0284c7"><span class="e">💰</span><b>2 · Entorno comercial</b>Necesidad de ingresos y beneficios, a menudo vendiendo publicidad.</div>
-<div class="sq" style="--c:#0891b2"><span class="e">🏛️</span><b>3 · Entorno político</b>Normas del gobierno y lucha de grupos de interés; implicaciones político-ideológicas.</div>
-<div class="sq" style="--c:#0d9488"><span class="e">🎬</span><b>4 · Géneros primarios</b>Información, entretenimiento, educación y publicidad. Cada medio con sus códigos.</div>
-<div class="sq" style="--c:#059669"><span class="e">🧑‍💻</span><b>5 · Receptores activos</b>Interpretan, filtran y critican según su experiencia y contexto.</div>
-<div class="sq" style="--c:#16a34a"><span class="e">🪟</span><b>6 · Representaciones importantes</b>Seleccionan, interpretan y enmarcan: fijan la agenda y los marcos narrativos.</div>
+<div class="sq" style="--c:#5aa0cf"><span class="e">🏗️</span><b>1 · Construidos</b>Son una reconstrucción, creación humana, un relato; no realidad pura.</div>
+<div class="sq" style="--c:#6ab0dc"><span class="e">💰</span><b>2 · Entorno comercial</b>Necesidad de ingresos y beneficios, a menudo vendiendo publicidad.</div>
+<div class="sq" style="--c:#6cc0cf"><span class="e">🏛️</span><b>3 · Entorno político</b>Normas del gobierno y lucha de grupos de interés; implicaciones político-ideológicas.</div>
+<div class="sq" style="--c:#6cc4b4"><span class="e">🎬</span><b>4 · Géneros primarios</b>Información, entretenimiento, educación y publicidad. Cada medio con sus códigos.</div>
+<div class="sq" style="--c:#74c69d"><span class="e">🧑‍💻</span><b>5 · Receptores activos</b>Interpretan, filtran y critican según su experiencia y contexto.</div>
+<div class="sq" style="--c:#8ccf94"><span class="e">🪟</span><b>6 · Representaciones importantes</b>Seleccionan, interpretan y enmarcan: fijan la agenda y los marcos narrativos.</div>
 </div>
 <div class="grid" style="margin-top:12px">
 <div class="note"><b>Principio 2 · Concentración</b>"Muchos medios en muy pocas manos" (concentración empresarial). La diap. 51 enlaza al mapa de grupos mediáticos en España (PDF/interactivo).</div>
@@ -245,16 +248,16 @@ summary{cursor:pointer;font-weight:700;color:var(--c)}
 <div class="box"><h4>"Medio" = entorno</h4>Sentido convencional: canal de información. Sentido McLuhan: <b>ambiente</b> que modela y estructura la sociedad. Como en biología: si cambias el medio, cambias el organismo; si cambia el medio de comunicación, cambia la cultura.</div>
 </div>
 <div class="grid s" style="margin-top:12px">
-<div class="sq" style="--c:#1d4ed8"><span class="e">🦾</span><b>Principio 1</b>Los medios son <b>extensiones</b> de facultades físicas o psíquicas (la técnica es el ser humano extendido).</div>
-<div class="sq" style="--c:#1d4ed8"><span class="e">🔧</span><b>Principio 2</b>Las sociedades se moldean más por los <b>medios</b> que por los <b>contenidos</b> (principio de Innis).</div>
-<div class="sq" style="--c:#1d4ed8"><span class="e">🪆</span><b>Principio 3</b>El contenido de un medio es <b>otro medio anterior</b>.</div>
+<div class="sq" style="--c:#6c8ee8"><span class="e">🦾</span><b>Principio 1</b>Los medios son <b>extensiones</b> de facultades físicas o psíquicas (la técnica es el ser humano extendido).</div>
+<div class="sq" style="--c:#6c8ee8"><span class="e">🔧</span><b>Principio 2</b>Las sociedades se moldean más por los <b>medios</b> que por los <b>contenidos</b> (principio de Innis).</div>
+<div class="sq" style="--c:#6c8ee8"><span class="e">🪆</span><b>Principio 3</b>El contenido de un medio es <b>otro medio anterior</b>.</div>
 </div>
 <div class="flow"><span class="st">TV</span><span class="ar">contiene →</span><span class="st">cine, radio, fotografía, escritura, palabra hablada</span></div>
 <div class="flow"><span class="st">Libro impreso → escritura</span><span class="st">Escritura → palabra hablada</span><span class="st">Cine → fotografía</span></div>
 </section>
 
 <!-- ============ 1.2 ============ -->
-<section id="s12" style="--c:#1d4ed8">
+<section id="s12" style="--c:#6c8ee8">
 <h2>🔱 1.2 Las leyes de los medios (tétrada de McLuhan) <label><input type="checkbox" data-k="s12"> ✔ Lo domino</label></h2>
 <p class="src">Diapositivas 67-73</p>
 <div class="grid">
@@ -263,23 +266,23 @@ summary{cursor:pointer;font-weight:700;color:var(--c)}
 </div>
 <h3>Las 4 leyes con sus ejemplos</h3>
 <div class="tetrad">
-<div class="box" style="--c:#16a34a"><h4>1 · EXTENSIÓN 🦾</h4>"Cada tecnología extiende o amplifica algún órgano o facultad del usuario" (aumenta, refuerza, intensifica, hace posible).<ul><li>Monasterios, iglesias, relojes → percepción del tiempo</li><li>Transportes → las piernas / percepción de distancias y espacio</li><li>Perspectiva · lectura en silencio · imprenta → conciencia individual</li><li>Radio · televisión · Internet</li></ul></div>
-<div class="box" style="--c:#dc2626"><h4>2 · OBSOLESCENCIA 🗑️</h4>"Cuando un medio extiende una facultad, partes del entorno de lo extendido se vuelven obsoletas. Si una zona de la experiencia se intensifica, otra queda disminuida o bloqueada" (caducidad, pérdida de relevancia).<ul><li>Escritura → la <b>memoria</b>, la ley, la costumbre</li><li>Automóvil → el caballo y otros transportes</li><li>Radio, TV, vídeo, Internet…</li></ul></div>
-<div class="box" style="--c:#2563eb"><h4>3 · RECUPERACIÓN ♻️</h4>"Todo medio recupera previamente algo obsoleto" (resurgir, reavivar, volver a ser relevante).<ul><li>Música en streaming ↔ vinilos</li><li>Internet ↔ lectura</li><li>Redes sociales ↔ comunidad omnipresente</li></ul></div>
-<div class="box" style="--c:#9333ea"><h4>4 · REVERSIÓN 🔄</h4>"Cada forma, llevada al límite de su potencial, invierte sus características" (contradicción, lo opuesto, paradoja, auto-negación).<ul><li>Automóvil → atascos y falta de movilidad</li><li>Fotografía digital → falta de acceso por exceso</li><li>Redes sociales → fractura social y polarización</li></ul></div>
+<div class="box" style="--c:#8ccf94"><h4>1 · EXTENSIÓN 🦾</h4>"Cada tecnología extiende o amplifica algún órgano o facultad del usuario" (aumenta, refuerza, intensifica, hace posible).<ul><li>Monasterios, iglesias, relojes → percepción del tiempo</li><li>Transportes → las piernas / percepción de distancias y espacio</li><li>Perspectiva · lectura en silencio · imprenta → conciencia individual</li><li>Radio · televisión · Internet</li></ul></div>
+<div class="box" style="--c:#f09a9a"><h4>2 · OBSOLESCENCIA 🗑️</h4>"Cuando un medio extiende una facultad, partes del entorno de lo extendido se vuelven obsoletas. Si una zona de la experiencia se intensifica, otra queda disminuida o bloqueada" (caducidad, pérdida de relevancia).<ul><li>Escritura → la <b>memoria</b>, la ley, la costumbre</li><li>Automóvil → el caballo y otros transportes</li><li>Radio, TV, vídeo, Internet…</li></ul></div>
+<div class="box" style="--c:#7b9cf0"><h4>3 · RECUPERACIÓN ♻️</h4>"Todo medio recupera previamente algo obsoleto" (resurgir, reavivar, volver a ser relevante).<ul><li>Música en streaming ↔ vinilos</li><li>Internet ↔ lectura</li><li>Redes sociales ↔ comunidad omnipresente</li></ul></div>
+<div class="box" style="--c:#c29af0"><h4>4 · REVERSIÓN 🔄</h4>"Cada forma, llevada al límite de su potencial, invierte sus características" (contradicción, lo opuesto, paradoja, auto-negación).<ul><li>Automóvil → atascos y falta de movilidad</li><li>Fotografía digital → falta de acceso por exceso</li><li>Redes sociales → fractura social y polarización</li></ul></div>
 </div>
 <h3>✍️ Ejercicio de la diapositiva 73: el smartphone</h3>
 <p>La diapositiva solo plantea las 4 preguntas. Haz tú la respuesta antes de tocar. Las sugerencias son <b>💡 añadido mío</b>.</p>
 <div class="grid">
-<div class="flip" style="--c:#16a34a"><div class="q">¿Qué extiende?</div><div class="a">💡 Memoria, voz, vista, alcance de contacto, orientación.</div></div>
-<div class="flip" style="--c:#dc2626"><div class="q">¿Qué hace obsoleto?</div><div class="a">💡 Cámara compacta, agenda, mapas en papel, reloj despertador, cabina telefónica.</div></div>
-<div class="flip" style="--c:#2563eb"><div class="q">¿Qué recupera?</div><div class="a">💡 La conversación escrita/epistolar (mensajes), la plaza pública y la comunidad.</div></div>
-<div class="flip" style="--c:#9333ea"><div class="q">¿Qué revierte?</div><div class="a">💡 Hiperconexión que produce aislamiento; estar siempre disponible reduce la disponibilidad real.</div></div>
+<div class="flip" style="--c:#8ccf94"><div class="q">¿Qué extiende?</div><div class="a">💡 Memoria, voz, vista, alcance de contacto, orientación.</div></div>
+<div class="flip" style="--c:#f09a9a"><div class="q">¿Qué hace obsoleto?</div><div class="a">💡 Cámara compacta, agenda, mapas en papel, reloj despertador, cabina telefónica.</div></div>
+<div class="flip" style="--c:#7b9cf0"><div class="q">¿Qué recupera?</div><div class="a">💡 La conversación escrita/epistolar (mensajes), la plaza pública y la comunidad.</div></div>
+<div class="flip" style="--c:#c29af0"><div class="q">¿Qué revierte?</div><div class="a">💡 Hiperconexión que produce aislamiento; estar siempre disponible reduce la disponibilidad real.</div></div>
 </div>
 </section>
 
 <!-- ============ 1.3 ============ -->
-<section id="s13" style="--c:#1d4ed8">
+<section id="s13" style="--c:#6c8ee8">
 <h2>📡 1.3 Tecnologías para la comunicación <label><input type="checkbox" data-k="s13"> ✔ Lo domino</label></h2>
 <p class="src">Diapositivas 75-100</p>
 <div class="grid">
@@ -288,10 +291,10 @@ summary{cursor:pointer;font-weight:700;color:var(--c)}
 </div>
 <h3>MEDIOS = TECNOLOGÍAS DEL SENTIDO · 4 dimensiones</h3>
 <div class="grid s">
-<div class="sq" style="--c:#0369a1"><span class="e">🛠️</span><b>Tecnológica</b>Herramientas para crear, almacenar y difundir contenidos.</div>
-<div class="sq" style="--c:#0284c7"><span class="e">🏢</span><b>Institucional</b>Cómo se organiza el trabajo y quién lo gestiona (empresas, redacciones, equipos).</div>
-<div class="sq" style="--c:#0891b2"><span class="e">💶</span><b>Económica</b>Recursos, dinero y modelos de negocio (creación y monetización de valor).</div>
-<div class="sq" style="--c:#0d9488"><span class="e">🎨</span><b>Cultural</b>Papel en la sociedad e influencia en identidad y cultura.</div>
+<div class="sq" style="--c:#5aa0cf"><span class="e">🛠️</span><b>Tecnológica</b>Herramientas para crear, almacenar y difundir contenidos.</div>
+<div class="sq" style="--c:#6ab0dc"><span class="e">🏢</span><b>Institucional</b>Cómo se organiza el trabajo y quién lo gestiona (empresas, redacciones, equipos).</div>
+<div class="sq" style="--c:#6cc0cf"><span class="e">💶</span><b>Económica</b>Recursos, dinero y modelos de negocio (creación y monetización de valor).</div>
+<div class="sq" style="--c:#6cc4b4"><span class="e">🎨</span><b>Cultural</b>Papel en la sociedad e influencia en identidad y cultura.</div>
 </div>
 
 <h3>🖨️ La imprenta (diap. 78-84)</h3>
@@ -323,7 +326,7 @@ summary{cursor:pointer;font-weight:700;color:var(--c)}
 </section>
 
 <!-- ============ 1.4 ============ -->
-<section id="s14" style="--c:#1d4ed8">
+<section id="s14" style="--c:#6c8ee8">
 <h2>📰 1.4 El auge de los medios masivos <label><input type="checkbox" data-k="s14"> ✔ Lo domino</label></h2>
 <p class="src">Diapositivas 102-160 (el índice de la diap. 3 lo incluye como 1.4)</p>
 <div class="quote">Un medio masivo no nace solo cuando se inventa el aparato: depende de las <b>demandas y usos sociales</b>. Se define por la relación entre <b>posibilidades técnicas + representaciones sociales + relación particular con el público</b>.</div>
@@ -411,12 +414,12 @@ summary{cursor:pointer;font-weight:700;color:var(--c)}
 <h4>🧠 Neil Postman y "Divertirse hasta morir" (1985)</h4>
 <div class="grid">
 <div class="box"><h4>Tesis</h4>Aplica la ecología de los medios (McLuhan). La TV, a diferencia de la imprenta, <b>convierte toda información en entretenimiento</b>: trivializa y fragmenta temas serios; prioriza espectáculo e imagen sobre el contenido. Era de la <b>tipografía</b> (pensamiento crítico, lógico, analítico) vs. era de la <b>TV</b> (gratificación instantánea, pensamiento superficial). Hoy más vigente: memes, vídeos virales, noticias cortas, redes y streaming.</div>
-<div class="box fill" style="--c:#7f1d1d"><h4>Orwell vs. Huxley</h4><ul><li>Orwell (<i>1984</i>): opresión <b>externa</b>, prohibir libros, ocultar la verdad, cultura cautiva, control por el <b>dolor</b>.</li><li>Huxley (<i>Un mundo feliz</i>): amamos la opresión; nadie querría leer; demasiada información → pasividad; la verdad ahogada en irrelevancia; cultura de trivialidades; control por el <b>placer</b>.</li><li>Postman: el presente se parece más a <b>Huxley</b>.</li></ul></div>
+<div class="box fill" style="--c:#e29a9a"><h4>Orwell vs. Huxley</h4><ul><li>Orwell (<i>1984</i>): opresión <b>externa</b>, prohibir libros, ocultar la verdad, cultura cautiva, control por el <b>dolor</b>.</li><li>Huxley (<i>Un mundo feliz</i>): amamos la opresión; nadie querría leer; demasiada información → pasividad; la verdad ahogada en irrelevancia; cultura de trivialidades; control por el <b>placer</b>.</li><li>Postman: el presente se parece más a <b>Huxley</b>.</li></ul></div>
 </div>
 </section>
 
 <!-- ============ LINEA DEL TIEMPO ============ -->
-<section id="tiempo" style="--c:#0f766e">
+<section id="tiempo" style="--c:#6cbfb4">
 <h2>⏳ Línea del tiempo (todas las fechas del tema)</h2>
 <p class="src">Desliza horizontalmente. Reúne las fechas de las diapositivas 39-160 y 208.</p>
 <ul class="tl">
@@ -453,7 +456,7 @@ summary{cursor:pointer;font-weight:700;color:var(--c)}
 </section>
 
 <!-- ============ 2.1 ============ -->
-<section id="s21" style="--c:#c2410c">
+<section id="s21" style="--c:#f0a070">
 <h2>🏭 2.1 Las bases: el cambio del s. XIX al XX <label><input type="checkbox" data-k="s21"> ✔ Lo domino</label></h2>
 <p class="src">Diapositivas 161-172</p>
 <div class="grid">
@@ -466,9 +469,9 @@ summary{cursor:pointer;font-weight:700;color:var(--c)}
 <h3>👥 La llegada de las masas (diap. 167-172)</h3>
 <p>Durante el XIX las masas ganan protagonismo político y social por tres vías:</p>
 <div class="grid s">
-<div class="sq" style="--c:#c2410c"><span class="e">✊</span><b>Convulsiones políticas</b>Revoluciones nacionalistas, anarquismo, revolución soviética.</div>
-<div class="sq" style="--c:#ea580c"><span class="e">🏙️</span><b>Cambios socioeconómicos</b>Grandes urbes, cinturones industriales, masas obreras.</div>
-<div class="sq" style="--c:#f97316"><span class="e">🎪</span><b>Nuevos espectáculos</b>Cine, radio, exposiciones y ferias internacionales.</div>
+<div class="sq" style="--c:#f0a070"><span class="e">✊</span><b>Convulsiones políticas</b>Revoluciones nacionalistas, anarquismo, revolución soviética.</div>
+<div class="sq" style="--c:#f4a97c"><span class="e">🏙️</span><b>Cambios socioeconómicos</b>Grandes urbes, cinturones industriales, masas obreras.</div>
+<div class="sq" style="--c:#f8b98a"><span class="e">🎪</span><b>Nuevos espectáculos</b>Cine, radio, exposiciones y ferias internacionales.</div>
 </div>
 <div class="grid" style="margin-top:12px">
 <div class="box"><h4>De dónde sale la investigación</h4>Prejuicio popular + teorización social = sustrato de la investigación sobre medios. Todas las interpretaciones (positivas o negativas) aceptaban que los medios ejercían <b>fuerte influencia</b>, por el concepto de <b>"masa"</b> como receptora.</div>
@@ -477,8 +480,8 @@ summary{cursor:pointer;font-weight:700;color:var(--c)}
 <h4>La masa: concepción negativa vs. positiva</h4>
 <div class="grid">
 <div class="box"><h4>Rasgos definitorios</h4><ul><li><b>Multitud numerosa y dispersa</b>, sin contacto directo</li><li><b>Desestructurada</b>: sin organización ni jerarquías</li><li><b>Sin identidad propia</b>: no genera pertenencia</li><li><b>Cohesionada por la emoción</b></li><li><b>Temporalidad limitada</b>: presente, sin continuidad</li><li><b>Heterogénea en origen, homogénea en conducta</b></li></ul></div>
-<div class="box" style="--c:#b91c1c"><h4>😠 Concepción negativa</h4><span class="chip" style="--c:#b91c1c">Alienante</span><span class="chip" style="--c:#b91c1c">Instintiva-irracional</span><span class="chip" style="--c:#b91c1c">Manipulable</span><span class="chip" style="--c:#b91c1c">Simplificadora</span><span class="chip" style="--c:#b91c1c">Dogmática</span><span class="chip" style="--c:#b91c1c">Sin conciencia histórica</span><span class="chip" style="--c:#b91c1c">Bajo nivel cultural</span><span class="chip" style="--c:#b91c1c">Irresponsable</span><span class="chip" style="--c:#b91c1c">Ciega</span><span class="chip" style="--c:#b91c1c">Infantil</span></div>
-<div class="box" style="--c:#15803d"><h4>😊 Concepción positiva</h4><span class="chip" style="--c:#15803d">Anti-elitista</span><span class="chip" style="--c:#15803d">Instintiva</span><span class="chip" style="--c:#15803d">Imprevisible</span><span class="chip" style="--c:#15803d">Renovadora</span><span class="chip" style="--c:#15803d">Irreprimible</span><span class="chip" style="--c:#15803d">Creativa</span><span class="chip" style="--c:#15803d">Asociada a la cultura popular</span><span class="chip" style="--c:#15803d">Coherente</span><span class="chip" style="--c:#15803d">Juvenil</span><span class="chip" style="--c:#15803d">Transformadora</span></div>
+<div class="box" style="--c:#ee8a8a"><h4>😠 Concepción negativa</h4><span class="chip" style="--c:#ee8a8a">Alienante</span><span class="chip" style="--c:#ee8a8a">Instintiva-irracional</span><span class="chip" style="--c:#ee8a8a">Manipulable</span><span class="chip" style="--c:#ee8a8a">Simplificadora</span><span class="chip" style="--c:#ee8a8a">Dogmática</span><span class="chip" style="--c:#ee8a8a">Sin conciencia histórica</span><span class="chip" style="--c:#ee8a8a">Bajo nivel cultural</span><span class="chip" style="--c:#ee8a8a">Irresponsable</span><span class="chip" style="--c:#ee8a8a">Ciega</span><span class="chip" style="--c:#ee8a8a">Infantil</span></div>
+<div class="box" style="--c:#8dd4a0"><h4>😊 Concepción positiva</h4><span class="chip" style="--c:#8dd4a0">Anti-elitista</span><span class="chip" style="--c:#8dd4a0">Instintiva</span><span class="chip" style="--c:#8dd4a0">Imprevisible</span><span class="chip" style="--c:#8dd4a0">Renovadora</span><span class="chip" style="--c:#8dd4a0">Irreprimible</span><span class="chip" style="--c:#8dd4a0">Creativa</span><span class="chip" style="--c:#8dd4a0">Asociada a la cultura popular</span><span class="chip" style="--c:#8dd4a0">Coherente</span><span class="chip" style="--c:#8dd4a0">Juvenil</span><span class="chip" style="--c:#8dd4a0">Transformadora</span></div>
 </div>
 <div class="note" style="max-width:520px;margin-top:10px"><b>⚠️ Ojo</b>La diapositiva 170 mezcla ambas listas de adjetivos sin separarlas visualmente. Las he agrupado por su sentido (positivo/negativo). Si en clase se clasifican distinto, prevalece la del profesor.</div>
 <h3>De la sociedad de masas a la cultura de masas (diap. 171-172)</h3>
@@ -487,18 +490,18 @@ summary{cursor:pointer;font-weight:700;color:var(--c)}
 <div class="box"><h4>De sociedad a cultura de masas</h4><ul><li>De la cultura popular a la cultura de masas</li><li>Individualismo, tribalismo y cultura de masas</li></ul></div>
 <div class="box"><h4>El sujeto-masa impone</h4><ul><li><b>Democratización del gusto</b> (imitación de las élites)</li><li>Fusión entre <b>individualización e indiferenciación</b></li></ul></div>
 </div>
-<div class="flow"><span class="st">Individualismo</span><span class="ar">+</span><span class="st">Tribalismo</span><span class="ar">+</span><span class="st">Masa</span><span class="ar">+</span><span class="st">Consumo</span><span class="ar">=</span><span class="st" style="background:#9a3412">Cultura de masas → SOCIEDAD INDIVIDUALISTA DE MASAS</span></div>
+<div class="flow"><span class="st">Individualismo</span><span class="ar">+</span><span class="st">Tribalismo</span><span class="ar">+</span><span class="st">Masa</span><span class="ar">+</span><span class="st">Consumo</span><span class="ar">=</span><span class="st" style="background:#e8a07a">Cultura de masas → SOCIEDAD INDIVIDUALISTA DE MASAS</span></div>
 </section>
 
 <!-- ============ 2.2 ============ -->
-<section id="s22" style="--c:#c2410c">
+<section id="s22" style="--c:#f0a070">
 <h2>👥 2.2 Primeras perspectivas sobre medios y sociedad <label><input type="checkbox" data-k="s22"> ✔ Lo domino</label></h2>
 <p class="src">Diapositivas 173-187</p>
 <div class="quote">El siglo XX es "la <b>primera edad de los medios masivos</b>". En las 2-3 primeras décadas, la influencia de los medios generó <b>fascinación y alarma</b>. Tres cuestiones:</div>
 <div class="grid s">
-<div class="sq" style="--c:#c2410c"><span class="e">⚡</span><b>① PODER</b>de los "nuevos" medios</div>
-<div class="sq" style="--c:#ea580c"><span class="e">🧩</span><b>② INTEGRACIÓN</b> o desintegración social</div>
-<div class="sq" style="--c:#f97316"><span class="e">🎓</span><b>③ ILUSTRACIÓN</b> pública: mejorar o destruir</div>
+<div class="sq" style="--c:#f0a070"><span class="e">⚡</span><b>① PODER</b>de los "nuevos" medios</div>
+<div class="sq" style="--c:#f4a97c"><span class="e">🧩</span><b>② INTEGRACIÓN</b> o desintegración social</div>
+<div class="sq" style="--c:#f8b98a"><span class="e">🎓</span><b>③ ILUSTRACIÓN</b> pública: mejorar o destruir</div>
 </div>
 <h3>⚡ ① El poder de los medios (diap. 175-177)</h3>
 <div class="grid">
@@ -520,14 +523,14 @@ summary{cursor:pointer;font-weight:700;color:var(--c)}
 </div>
 <h3>🐐 Los medios como chivo expiatorio (diap. 185-187)</h3>
 <div class="grid">
-<div class="box fill" style="--c:#9a3412"><h4>Pánicos morales</h4>Oleadas de alarma: reacción de rechazo a un fenómeno sociocultural o colectivo percibido como amenaza a los valores y al estilo de vida. Constante: acusar a los medios de percepciones negativas, sobre todo por sus representaciones del <b>crimen, sexo y violencia</b>.</div>
+<div class="box fill" style="--c:#e8a07a"><h4>Pánicos morales</h4>Oleadas de alarma: reacción de rechazo a un fenómeno sociocultural o colectivo percibido como amenaza a los valores y al estilo de vida. Constante: acusar a los medios de percepciones negativas, sobre todo por sus representaciones del <b>crimen, sexo y violencia</b>.</div>
 <div class="box"><h4>Nuevos males atribuidos</h4><b>Social:</b> protestas políticas violentas, xenofobia, declive de la democracia (apatía y cinismo). <b>Individual:</b> depresión, codicia, obesidad (y su opuesto), lasitud.</div>
 <div class="box"><h4>Hoy: Internet, redes y móviles</h4>Sospechosos de generar <b>adicciones</b>, fomentar violencia y odio, y de dar cobijo a pornografía infantil o terrorismo. <b>Paradoja</b>: son los propios medios los que dan cobertura a estos "pánicos".</div>
 </div>
 </section>
 
 <!-- ============ 3.1 ============ -->
-<section id="s31" style="--c:#7e22ce">
+<section id="s31" style="--c:#b48ae0">
 <h2>🎭 3.1 Del folklore a la cultura masiva <label><input type="checkbox" data-k="s31"> ✔ Lo domino</label></h2>
 <p class="src">Diapositivas 188-206</p>
 <div class="quote">Los medios se han interpretado como herramientas <b>educativas y democratizadoras</b> y como fuentes de <b>alarma social</b>. De ahí se pasa a la <b>cultura de masas</b> como sistema cultural en sí mismo. Bloque 3: del <b>folklore</b> (local, tradicional) a la <b>cultura masiva</b> (producida, distribuida y consumida a gran escala) y la clasificación de <b>Umberto Eco</b>.</div>
@@ -544,9 +547,9 @@ summary{cursor:pointer;font-weight:700;color:var(--c)}
 </div>
 <h3>Tres visiones de la cultura de masas (diap. 196-197)</h3>
 <div class="grid">
-<div class="box" style="--c:#b91c1c"><h4>👎 Negativa A · Elitista</h4><b>José Ortega y Gasset, T. S. Eliot</b>. La cultura para las masas genera una sociedad de <b>gustos vulgares</b>, se pierde sensibilidad artística y literaria; ausencia de referentes morales o culturales sólidos; la cultura comercial sustituye cualquier jerarquía o autoridad intelectual.</div>
-<div class="box" style="--c:#b91c1c"><h4>👎 Negativa B · Marxista / industria cultural</h4>La cultura de masas sirve al <b>mercado</b> y a la lógica capitalista. Mantiene a la población en <b>pasividad y conformismo</b>, fomenta el consumo en vez de la reflexión. El ciudadano = consumidor; refuerza valores individualistas y competitivos del liberalismo económico.</div>
-<div class="box" style="--c:#15803d"><h4>👍 Positiva · Liberal</h4>Fenómeno <b>democratizador</b>: acceso a bienes culturales antes reservados a élites. Educación, tiempo libre y bienes asequibles (libros de bolsillo, música en streaming). Aunque lo más popular no siempre es lo más sofisticado o de más calidad artística.</div>
+<div class="box" style="--c:#ee8a8a"><h4>👎 Negativa A · Elitista</h4><b>José Ortega y Gasset, T. S. Eliot</b>. La cultura para las masas genera una sociedad de <b>gustos vulgares</b>, se pierde sensibilidad artística y literaria; ausencia de referentes morales o culturales sólidos; la cultura comercial sustituye cualquier jerarquía o autoridad intelectual.</div>
+<div class="box" style="--c:#ee8a8a"><h4>👎 Negativa B · Marxista / industria cultural</h4>La cultura de masas sirve al <b>mercado</b> y a la lógica capitalista. Mantiene a la población en <b>pasividad y conformismo</b>, fomenta el consumo en vez de la reflexión. El ciudadano = consumidor; refuerza valores individualistas y competitivos del liberalismo económico.</div>
+<div class="box" style="--c:#8dd4a0"><h4>👍 Positiva · Liberal</h4>Fenómeno <b>democratizador</b>: acceso a bienes culturales antes reservados a élites. Educación, tiempo libre y bienes asequibles (libros de bolsillo, música en streaming). Aunque lo más popular no siempre es lo más sofisticado o de más calidad artística.</div>
 </div>
 <div class="note bl" style="max-width:560px;margin-top:10px"><b>🎬 Recurso: El Siglo del Yo (The Century of the Self)</b>BBC, 2002 · Adam Curtis · 240 min · Reino Unido · inglés. Cómo los poderosos han usado las teorías de <b>Freud</b> (y Edward Bernays) para controlar a las "peligrosas" masas en la democracia de masas.</div>
 <h3>Alta cultura vs. cultura popular (diap. 199-206)</h3>
@@ -559,18 +562,18 @@ summary{cursor:pointer;font-weight:700;color:var(--c)}
 </section>
 
 <!-- ============ 3.2 ============ -->
-<section id="s32" style="--c:#7e22ce">
+<section id="s32" style="--c:#b48ae0">
 <h2>🦸 3.2 Apocalípticos e integrados <label><input type="checkbox" data-k="s32"> ✔ Lo domino</label></h2>
 <p class="src">Diapositivas 207-219</p>
 <div class="box"><h4>👤 Umberto Eco (1932-2016)</h4>Filósofo, semiólogo, crítico cultural y novelista italiano, nacido en <b>Alessandria (Piamonte)</b>. Doctor en Filosofía en <b>Turín</b> (tesis sobre la estética en Santo Tomás). Comentarista en la <b>RAI</b>; clases de Estética en Turín y Milán; en los 60 consolida su fama en teoría de la comunicación, cultura de masas y semiótica. Cátedra en <b>Bolonia</b>. Fama mundial por <i>El nombre de la rosa</i> (1980). Obra clave: <b>Apocalípticos e integrados (1964)</b>. Fue el <b>primero</b> en organizar las teorías de la comunicación de masas.</div>
 <h3>Dos polos</h3>
 <div class="grid">
-<div class="box fill" style="--c:#991b1b"><h4>☠️ APOCALÍPTICOS</h4>Ven en prensa, radio, TV y cultura popular una <b>amenaza</b> para la sensibilidad artística y la autonomía del pensamiento. La cultura de masas <b>uniformiza</b>, empobrece el arte y convierte a los ciudadanos en <b>consumidores pasivos</b>. Visión elitista o influida por el <b>marxismo</b>: los medios son herramientas del capitalismo para manipular y dominar.</div>
-<div class="box fill" style="--c:#166534"><h4>🌈 INTEGRADOS</h4>Postura <b>optimista</b>. Democratiza el acceso a información y vida pública; las clases populares disfrutan de expresiones artísticas; fomenta la <b>igualdad cultural</b>. Los medios, motor de progreso: unifican sensibilidades y abren nuevas posibilidades de conocimiento.</div>
+<div class="box fill" style="--c:#e88a8a"><h4>☠️ APOCALÍPTICOS</h4>Ven en prensa, radio, TV y cultura popular una <b>amenaza</b> para la sensibilidad artística y la autonomía del pensamiento. La cultura de masas <b>uniformiza</b>, empobrece el arte y convierte a los ciudadanos en <b>consumidores pasivos</b>. Visión elitista o influida por el <b>marxismo</b>: los medios son herramientas del capitalismo para manipular y dominar.</div>
+<div class="box fill" style="--c:#7cc590"><h4>🌈 INTEGRADOS</h4>Postura <b>optimista</b>. Democratiza el acceso a información y vida pública; las clases populares disfrutan de expresiones artísticas; fomenta la <b>igualdad cultural</b>. Los medios, motor de progreso: unifican sensibilidades y abren nuevas posibilidades de conocimiento.</div>
 </div>
 <div class="grid" style="margin-top:12px">
-<div class="box" style="--c:#b91c1c"><h4>👎 Críticas a la cultura de masas</h4><ul><li>Evita la innovación para no incomodar a ningún sector</li><li>Globaliza y <b>borra identidades locales</b></li><li>Favorece conformismo y pasividad</li><li>Sometida a la <b>lógica del mercado</b>: ofrece solo lo que vende y sugiere qué desear</li><li>Trivializa el arte, imita sus formas sin originalidad</li><li>Destruye la reflexión a favor de emociones rápidas</li></ul></div>
-<div class="box" style="--c:#15803d"><h4>👍 Ventajas</h4><ul><li>Participación cultural en <b>igualdad de condiciones</b></li><li>Acceso a información de quienes estaban marginados</li><li>Fomenta curiosidad y conocimiento</li><li>Reduce diferencias de clase con un <b>gusto compartido</b></li><li>Renovación cultural: nuevos lenguajes artísticos y realidades antes inaccesibles</li></ul></div>
+<div class="box" style="--c:#ee8a8a"><h4>👎 Críticas a la cultura de masas</h4><ul><li>Evita la innovación para no incomodar a ningún sector</li><li>Globaliza y <b>borra identidades locales</b></li><li>Favorece conformismo y pasividad</li><li>Sometida a la <b>lógica del mercado</b>: ofrece solo lo que vende y sugiere qué desear</li><li>Trivializa el arte, imita sus formas sin originalidad</li><li>Destruye la reflexión a favor de emociones rápidas</li></ul></div>
+<div class="box" style="--c:#8dd4a0"><h4>👍 Ventajas</h4><ul><li>Participación cultural en <b>igualdad de condiciones</b></li><li>Acceso a información de quienes estaban marginados</li><li>Fomenta curiosidad y conocimiento</li><li>Reduce diferencias de clase con un <b>gusto compartido</b></li><li>Renovación cultural: nuevos lenguajes artísticos y realidades antes inaccesibles</li></ul></div>
 </div>
 <h3>⚖️ La postura intermedia de Eco</h3>
 <div class="grid">
@@ -580,18 +583,18 @@ summary{cursor:pointer;font-weight:700;color:var(--c)}
 </div>
 <h3>🦸 Ejemplo estrella: Superman</h3>
 <div class="grid">
-<div class="sq" style="--c:#1d4ed8"><span class="e">🦸</span><b>Dualidad</b>Lo <b>extraordinario</b> (alienígena invencible) + lo <b>cotidiano</b> (Clark Kent: periodista tímido, torpe, ignorado). El lector se ve en Kent y fantasea con quitarse el traje gris de oficinista.</div>
-<div class="sq" style="--c:#b91c1c"><span class="e">🔁</span><b>Fórmula fija</b>Villano amenaza → Superman aparece → lo derrota → todo vuelve a la normalidad. No envejece, no evoluciona; si muere, resucita (como todo mito). Como el cuento que los niños piden oír igual.</div>
-<div class="sq" style="--c:#7e22ce"><span class="e">🧱</span><b>Mensaje ideológico</b>Podría transformar la sociedad, pero solo atrapa ladrones, salva Metrópolis, protege la <b>propiedad privada</b>. El mal es puntual; el bien, gestos individuales. Sin cuestionar las estructuras.</div>
-<div class="sq" style="--c:#0f766e"><span class="e">🧲</span><b>Conclusión</b>Un cómic infantil es un <b>vehículo ideológico poderoso</b>: accesible, seductor, pero conservador y repetitivo; enseña a conformarse con el orden existente.</div>
+<div class="sq" style="--c:#6c8ee8"><span class="e">🦸</span><b>Dualidad</b>Lo <b>extraordinario</b> (alienígena invencible) + lo <b>cotidiano</b> (Clark Kent: periodista tímido, torpe, ignorado). El lector se ve en Kent y fantasea con quitarse el traje gris de oficinista.</div>
+<div class="sq" style="--c:#ee8a8a"><span class="e">🔁</span><b>Fórmula fija</b>Villano amenaza → Superman aparece → lo derrota → todo vuelve a la normalidad. No envejece, no evoluciona; si muere, resucita (como todo mito). Como el cuento que los niños piden oír igual.</div>
+<div class="sq" style="--c:#b48ae0"><span class="e">🧱</span><b>Mensaje ideológico</b>Podría transformar la sociedad, pero solo atrapa ladrones, salva Metrópolis, protege la <b>propiedad privada</b>. El mal es puntual; el bien, gestos individuales. Sin cuestionar las estructuras.</div>
+<div class="sq" style="--c:#6cbfb4"><span class="e">🧲</span><b>Conclusión</b>Un cómic infantil es un <b>vehículo ideológico poderoso</b>: accesible, seductor, pero conservador y repetitivo; enseña a conformarse con el orden existente.</div>
 </div>
 <h3>5 ideas clave de los productos de la cultura de masas (diap. 218)</h3>
 <div class="grid s">
-<div class="sq" style="--c:#7e22ce"><span class="e">👨‍👩‍👧‍👦</span><b>1 Gran público</b>Atraer a la mayoría; accesibles y comprensibles.</div>
-<div class="sq" style="--c:#9333ea"><span class="e">🏭</span><b>2 Producción industrial y fórmulas estables</b>En serie; esquemas repetidos que garantizan éxito.</div>
-<div class="sq" style="--c:#a855f7"><span class="e">❓</span><b>3 Prestigio cuestionado</b>Triviales frente a la "alta cultura".</div>
-<div class="sq" style="--c:#7e22ce"><span class="e">💵</span><b>4 Finalidad comercial</b>Se producen para vender y generar beneficios.</div>
-<div class="sq" style="--c:#9333ea"><span class="e">🟰</span><b>5 Estandarización</b>Homogeneizan gustos y reducen la diversidad.</div>
+<div class="sq" style="--c:#b48ae0"><span class="e">👨‍👩‍👧‍👦</span><b>1 Gran público</b>Atraer a la mayoría; accesibles y comprensibles.</div>
+<div class="sq" style="--c:#c29af0"><span class="e">🏭</span><b>2 Producción industrial y fórmulas estables</b>En serie; esquemas repetidos que garantizan éxito.</div>
+<div class="sq" style="--c:#cfa8f5"><span class="e">❓</span><b>3 Prestigio cuestionado</b>Triviales frente a la "alta cultura".</div>
+<div class="sq" style="--c:#b48ae0"><span class="e">💵</span><b>4 Finalidad comercial</b>Se producen para vender y generar beneficios.</div>
+<div class="sq" style="--c:#c29af0"><span class="e">🟰</span><b>5 Estandarización</b>Homogeneizan gustos y reducen la diversidad.</div>
 </div>
 <div class="grid" style="margin-top:12px">
 <div class="note bl"><b>🎸 The Four Chord Song (2008)</b>The Axis of Awesome: muchos grandes éxitos siguen la misma "receta" de 4 acordes (como la "receta de la Coca-Cola"). Ejemplo de estandarización.</div>
@@ -600,39 +603,39 @@ summary{cursor:pointer;font-weight:700;color:var(--c)}
 </section>
 
 <!-- ============ REPASO ============ -->
-<section id="repaso" style="--c:#be123c">
+<section id="repaso" style="--c:#f09ab4">
 <h2>🧠 Repaso: tarjetas de memoria</h2>
 <p class="src">Contesta mentalmente y toca para comprobar. Los botones de arriba (👁️) muestran u ocultan todas las respuestas.</p>
 <div class="grid">
-<div class="flip" style="--c:#be123c"><div class="q">Las 3 diferencias entre comunicación de masas y las demás</div><div class="a">Fuente (organización), transmisión (compleja, varias organizaciones) y feedback (unidireccional, indirecto).</div></div>
-<div class="flip" style="--c:#be123c"><div class="q">Los 6 usos de los medios en la vida diaria</div><div class="a">Placer, sociabilidad, compañía, emociones, información e interpretación.</div></div>
-<div class="flip" style="--c:#be123c"><div class="q">¿Qué es la interacción parasocial?</div><div class="a">Conexión psicológica con famosos conocidos a través de los medios.</div></div>
-<div class="flip" style="--c:#be123c"><div class="q">¿De qué 3 formas presentan los medios ideas de la cultura?</div><div class="a">Códigos de conducta aceptables · qué y a quién tener en cuenta · entendernos a nosotros y nuestra (des)conexión.</div></div>
-<div class="flip" style="--c:#be123c"><div class="q">Seis grados de separación: ¿quién y cuándo?</div><div class="a">Stanley Milgram, 1967, experimento de postales ("mundo pequeño"). Juego de Kevin Bacon en 1994.</div></div>
-<div class="flip" style="--c:#be123c"><div class="q">Los 6 principios de la alfabetización mediática</div><div class="a">Construidos · entorno comercial · entorno político · géneros primarios (información, entretenimiento, educación, publicidad) · receptores activos · representaciones que dan forma a la realidad.</div></div>
-<div class="flip" style="--c:#be123c"><div class="q">Determinismo tecnológico vs. ecología de los medios</div><div class="a">Determinismo: causa unidireccional y simple. Ecología: interdependencia, multidireccional, compleja.</div></div>
-<div class="flip" style="--c:#be123c"><div class="q">Innis: medios pesados vs. livianos</div><div class="a">Pesados → civilizaciones duraderas y pequeñas (Egipto). Livianos → breves y extensas (Roma, Inca).</div></div>
-<div class="flip" style="--c:#be123c"><div class="q">Los 3 principios de McLuhan</div><div class="a">Medios = extensiones del ser humano · pesa más el medio que el contenido · el contenido de un medio es otro medio anterior.</div></div>
-<div class="flip" style="--c:#be123c"><div class="q">Tétrada de McLuhan</div><div class="a">Extensión, obsolescencia, recuperación, reversión.</div></div>
-<div class="flip" style="--c:#be123c"><div class="q">Cuatro dimensiones de los medios</div><div class="a">Tecnológica, institucional, económica y cultural.</div></div>
-<div class="flip" style="--c:#be123c"><div class="q">Gutenberg: fecha y efecto según McLuhan</div><div class="a">1450-56, Biblia con tipos móviles. Lectura individual, pensamiento lineal y racional; "Era Gutenberg".</div></div>
-<div class="flip" style="--c:#be123c"><div class="q">¿Por qué surge el telégrafo óptico de Chappe en 1790?</div><div class="a">La Revolución Francesa creó el Estado Nación, que necesitaba comunicación rápida para su unidad.</div></div>
-<div class="flip" style="--c:#be123c"><div class="q">Del arte al uso familiar: ¿quién y qué marca?</div><div class="a">George Eastman, Kodak, 1888: primera cámara de serie; fotografía de masas.</div></div>
-<div class="flip" style="--c:#be123c"><div class="q">¿Por qué nace la pirámide invertida?</div><div class="a">Limitaciones del telégrafo en la Guerra de Secesión: lo más importante primero.</div></div>
-<div class="flip" style="--c:#be123c"><div class="q">Penny press</div><div class="a">The New York Sun, 1833, Benjamin Day; prensa barata para obreros alfabetizados, sensacionalista.</div></div>
-<div class="flip" style="--c:#be123c"><div class="q">Cinetoscopio vs. cinematógrafo</div><div class="a">Edison 1891 (visor individual) vs. Lumière 1895 (proyección colectiva).</div></div>
-<div class="flip" style="--c:#be123c"><div class="q">Radio: transistor</div><div class="a">Radio portátil → escucha individual (adiós a la audición familiar) y programación segmentada.</div></div>
-<div class="flip" style="--c:#be123c"><div class="q">Paleotelevisión vs. neotelevisión</div><div class="a">Paleo (1950-80): lineal, centralizada, familiar, formal, pasiva. Neo (1980-hoy): a demanda, descentralizada, segmentada, entretenimiento, interactiva.</div></div>
-<div class="flip" style="--c:#be123c"><div class="q">Postman: Orwell o Huxley</div><div class="a">Huxley (<i>Un mundo feliz</i>): control por el placer y la trivialidad, no por el dolor.</div></div>
-<div class="flip" style="--c:#be123c"><div class="q">Cambio económico s. XIX→XX</div><div class="a">De capitalismo de producción a capitalismo de consumo: ocio, urbes, economía financiera.</div></div>
-<div class="flip" style="--c:#be123c"><div class="q">Rasgos de la masa</div><div class="a">Numerosa y dispersa, desestructurada, sin identidad propia, unida por la emoción, temporal, heterogénea en origen y homogénea en conducta.</div></div>
-<div class="flip" style="--c:#be123c"><div class="q">Las 3 cuestiones de la primera edad de los medios</div><div class="a">Poder, integración/desintegración social, ilustración pública.</div></div>
-<div class="flip" style="--c:#be123c"><div class="q">¿Qué es un pánico moral?</div><div class="a">Reacción de rechazo a un fenómeno o colectivo percibido como amenaza a los valores; se culpa a los medios (crimen, sexo, violencia).</div></div>
-<div class="flip" style="--c:#be123c"><div class="q">Cultura popular vs. cultura de masas vs. folklore</div><div class="a">Popular: qué contenidos gustan. Masas: proceso industrial de producción y consumo. Folklore: tradición local, oral, preindustrial.</div></div>
-<div class="flip" style="--c:#be123c"><div class="q">Tres visiones de la cultura de masas</div><div class="a">Negativa elitista (Ortega y Gasset, Eliot) · negativa marxista/industria cultural · positiva liberal (democratizadora).</div></div>
-<div class="flip" style="--c:#be123c"><div class="q">Apocalípticos vs. integrados</div><div class="a">Apocalípticos: amenaza y manipulación. Integrados: democratización y progreso. Eco: ni uno ni otro, caso por caso.</div></div>
-<div class="flip" style="--c:#be123c"><div class="q">¿Qué demuestra Eco con Superman?</div><div class="a">Un cómic inocente transmite ideología conservadora: repetición, sin cambio estructural, protege la propiedad privada.</div></div>
-<div class="flip" style="--c:#be123c"><div class="q">5 ideas clave de los productos de masas</div><div class="a">Gran público · producción industrial y fórmulas · prestigio cuestionado · finalidad comercial · estandarización.</div></div>
+<div class="flip" style="--c:#f09ab4"><div class="q">Las 3 diferencias entre comunicación de masas y las demás</div><div class="a">Fuente (organización), transmisión (compleja, varias organizaciones) y feedback (unidireccional, indirecto).</div></div>
+<div class="flip" style="--c:#f09ab4"><div class="q">Los 6 usos de los medios en la vida diaria</div><div class="a">Placer, sociabilidad, compañía, emociones, información e interpretación.</div></div>
+<div class="flip" style="--c:#f09ab4"><div class="q">¿Qué es la interacción parasocial?</div><div class="a">Conexión psicológica con famosos conocidos a través de los medios.</div></div>
+<div class="flip" style="--c:#f09ab4"><div class="q">¿De qué 3 formas presentan los medios ideas de la cultura?</div><div class="a">Códigos de conducta aceptables · qué y a quién tener en cuenta · entendernos a nosotros y nuestra (des)conexión.</div></div>
+<div class="flip" style="--c:#f09ab4"><div class="q">Seis grados de separación: ¿quién y cuándo?</div><div class="a">Stanley Milgram, 1967, experimento de postales ("mundo pequeño"). Juego de Kevin Bacon en 1994.</div></div>
+<div class="flip" style="--c:#f09ab4"><div class="q">Los 6 principios de la alfabetización mediática</div><div class="a">Construidos · entorno comercial · entorno político · géneros primarios (información, entretenimiento, educación, publicidad) · receptores activos · representaciones que dan forma a la realidad.</div></div>
+<div class="flip" style="--c:#f09ab4"><div class="q">Determinismo tecnológico vs. ecología de los medios</div><div class="a">Determinismo: causa unidireccional y simple. Ecología: interdependencia, multidireccional, compleja.</div></div>
+<div class="flip" style="--c:#f09ab4"><div class="q">Innis: medios pesados vs. livianos</div><div class="a">Pesados → civilizaciones duraderas y pequeñas (Egipto). Livianos → breves y extensas (Roma, Inca).</div></div>
+<div class="flip" style="--c:#f09ab4"><div class="q">Los 3 principios de McLuhan</div><div class="a">Medios = extensiones del ser humano · pesa más el medio que el contenido · el contenido de un medio es otro medio anterior.</div></div>
+<div class="flip" style="--c:#f09ab4"><div class="q">Tétrada de McLuhan</div><div class="a">Extensión, obsolescencia, recuperación, reversión.</div></div>
+<div class="flip" style="--c:#f09ab4"><div class="q">Cuatro dimensiones de los medios</div><div class="a">Tecnológica, institucional, económica y cultural.</div></div>
+<div class="flip" style="--c:#f09ab4"><div class="q">Gutenberg: fecha y efecto según McLuhan</div><div class="a">1450-56, Biblia con tipos móviles. Lectura individual, pensamiento lineal y racional; "Era Gutenberg".</div></div>
+<div class="flip" style="--c:#f09ab4"><div class="q">¿Por qué surge el telégrafo óptico de Chappe en 1790?</div><div class="a">La Revolución Francesa creó el Estado Nación, que necesitaba comunicación rápida para su unidad.</div></div>
+<div class="flip" style="--c:#f09ab4"><div class="q">Del arte al uso familiar: ¿quién y qué marca?</div><div class="a">George Eastman, Kodak, 1888: primera cámara de serie; fotografía de masas.</div></div>
+<div class="flip" style="--c:#f09ab4"><div class="q">¿Por qué nace la pirámide invertida?</div><div class="a">Limitaciones del telégrafo en la Guerra de Secesión: lo más importante primero.</div></div>
+<div class="flip" style="--c:#f09ab4"><div class="q">Penny press</div><div class="a">The New York Sun, 1833, Benjamin Day; prensa barata para obreros alfabetizados, sensacionalista.</div></div>
+<div class="flip" style="--c:#f09ab4"><div class="q">Cinetoscopio vs. cinematógrafo</div><div class="a">Edison 1891 (visor individual) vs. Lumière 1895 (proyección colectiva).</div></div>
+<div class="flip" style="--c:#f09ab4"><div class="q">Radio: transistor</div><div class="a">Radio portátil → escucha individual (adiós a la audición familiar) y programación segmentada.</div></div>
+<div class="flip" style="--c:#f09ab4"><div class="q">Paleotelevisión vs. neotelevisión</div><div class="a">Paleo (1950-80): lineal, centralizada, familiar, formal, pasiva. Neo (1980-hoy): a demanda, descentralizada, segmentada, entretenimiento, interactiva.</div></div>
+<div class="flip" style="--c:#f09ab4"><div class="q">Postman: Orwell o Huxley</div><div class="a">Huxley (<i>Un mundo feliz</i>): control por el placer y la trivialidad, no por el dolor.</div></div>
+<div class="flip" style="--c:#f09ab4"><div class="q">Cambio económico s. XIX→XX</div><div class="a">De capitalismo de producción a capitalismo de consumo: ocio, urbes, economía financiera.</div></div>
+<div class="flip" style="--c:#f09ab4"><div class="q">Rasgos de la masa</div><div class="a">Numerosa y dispersa, desestructurada, sin identidad propia, unida por la emoción, temporal, heterogénea en origen y homogénea en conducta.</div></div>
+<div class="flip" style="--c:#f09ab4"><div class="q">Las 3 cuestiones de la primera edad de los medios</div><div class="a">Poder, integración/desintegración social, ilustración pública.</div></div>
+<div class="flip" style="--c:#f09ab4"><div class="q">¿Qué es un pánico moral?</div><div class="a">Reacción de rechazo a un fenómeno o colectivo percibido como amenaza a los valores; se culpa a los medios (crimen, sexo, violencia).</div></div>
+<div class="flip" style="--c:#f09ab4"><div class="q">Cultura popular vs. cultura de masas vs. folklore</div><div class="a">Popular: qué contenidos gustan. Masas: proceso industrial de producción y consumo. Folklore: tradición local, oral, preindustrial.</div></div>
+<div class="flip" style="--c:#f09ab4"><div class="q">Tres visiones de la cultura de masas</div><div class="a">Negativa elitista (Ortega y Gasset, Eliot) · negativa marxista/industria cultural · positiva liberal (democratizadora).</div></div>
+<div class="flip" style="--c:#f09ab4"><div class="q">Apocalípticos vs. integrados</div><div class="a">Apocalípticos: amenaza y manipulación. Integrados: democratización y progreso. Eco: ni uno ni otro, caso por caso.</div></div>
+<div class="flip" style="--c:#f09ab4"><div class="q">¿Qué demuestra Eco con Superman?</div><div class="a">Un cómic inocente transmite ideología conservadora: repetición, sin cambio estructural, protege la propiedad privada.</div></div>
+<div class="flip" style="--c:#f09ab4"><div class="q">5 ideas clave de los productos de masas</div><div class="a">Gran público · producción industrial y fórmulas · prestigio cuestionado · finalidad comercial · estandarización.</div></div>
 </div>
 </section>
 
