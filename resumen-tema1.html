@@ -39,7 +39,7 @@ h3{margin:18px 0 8px;color:var(--c);border-bottom:2px dashed var(--c);padding-bo
 .note{background:#fff176;padding:12px 12px 14px;box-shadow:4px 6px 10px #0004;transform:rotate(-1.2deg);font-family:"Segoe Print","Comic Sans MS","Bradley Hand",cursive;font-size:.88rem;border-top:14px solid #0001}
 .note:nth-child(even){transform:rotate(1.3deg)}
 .note.pk{background:#ffc1d4}.note.gn{background:#b9f6ca}.note.bl{background:#b3e5fc}.note.or{background:#ffd8a8}
-.note b{display:block;margin-bottom:3px}
+.note>b:first-child{display:block;margin-bottom:3px}
 .flip{background:#fff;border:3px dashed var(--c);border-radius:10px;padding:10px 12px;cursor:pointer;min-height:90px}
 .flip .q{font-weight:700}
 .flip .a{display:none;margin-top:6px;padding-top:6px;border-top:1px solid #ccc}
@@ -66,7 +66,8 @@ summary{cursor:pointer;font-weight:700;color:var(--c)}
 .hide{display:none!important}
 .legend{display:flex;gap:10px;flex-wrap:wrap;font-size:.8rem;margin:6px 0}
 @media(max-width:600px){.grid.w{grid-template-columns:1fr}.tetrad{grid-template-columns:1fr}}
-@media print{nav,#prog{display:none}.flip .a{display:block}}
+@media print{nav,#prog{display:none}.flip .a{display:block}.flip:not(.on):after{display:none}section>h2 label{display:none}body{background:#fff;font-size:12px}section{break-inside:auto}.box,.note,.sq,.flip,tr,.quote,.tl li{break-inside:avoid}h3,h4{break-after:avoid}.tl{flex-wrap:wrap;overflow:visible}.tl li{flex:0 0 140px}.note{transform:none}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+.e:empty{display:none}
 </style>
 </head>
 <body>
